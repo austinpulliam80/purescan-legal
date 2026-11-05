@@ -50,8 +50,6 @@
       --card-border: rgba(26,67,49,0.12); /* green-tinted border */
       --text: #1A2B22;            /* very dark green-black for readability */
       --muted: #5A7A68;           /* muted sage for secondary text */
-      --yellow: #D4A017;          /* warm amber, harmonized with cream */
-      --red: #C0392B;             /* deep red, still legible on cream */
     }
 
     html { scroll-behavior: smooth; scroll-padding-top: 100px; }
@@ -504,121 +502,6 @@
       line-height: 1.7;
     }
 
-    /* ── CONCERN LEVELS ── */
-    .concern-section {
-      background: var(--bg2);
-      border-top: 1px solid var(--card-border);
-      border-bottom: 1px solid var(--card-border);
-    }
-
-    .concern-inner {
-      max-width: 1140px;
-      margin: 0 auto;
-      padding: 100px 24px;
-    }
-
-    .concern-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
-      margin-top: 56px;
-    }
-
-    .concern-card {
-      background: var(--card);
-      border: 1px solid var(--card-border);
-      border-radius: 16px;
-      padding: 28px 24px;
-      display: flex;
-      align-items: flex-start;
-      gap: 16px;
-      transition: transform 0.2s;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.02);
-    }
-
-    .concern-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0,0,0,0.06); }
-
-    .concern-dot {
-      width: 14px;
-      height: 14px;
-      border-radius: 50%;
-      margin-top: 4px;
-      flex-shrink: 0;
-    }
-
-    .concern-dot.low { background: var(--green); box-shadow: 0 0 10px var(--green-glow); }
-    .concern-dot.medium { background: #F5C842; box-shadow: 0 0 10px rgba(245,200,66,0.4); }
-    .concern-dot.high { background: var(--red); box-shadow: 0 0 10px rgba(232,69,69,0.4); }
-    .concern-dot.unknown { background: #E2E8F0; border: 1px solid #CBD5E1; }
-
-    .concern-info-label {
-      font-size: 13px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      margin-bottom: 4px;
-    }
-
-    .concern-info-label.low { color: var(--green); }
-    .concern-info-label.medium { color: #d9a822; }
-    .concern-info-label.high { color: var(--red); }
-    .concern-info-label.unknown { color: var(--muted); }
-
-    .concern-info-desc {
-      font-size: 14px;
-      color: var(--muted);
-      line-height: 1.5;
-    }
-
-    /* ── REGULATORY ── */
-    .regions-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
-      margin-top: 56px;
-    }
-
-    .region-card {
-      background: var(--card);
-      border: 1px solid var(--card-border);
-      border-radius: 16px;
-      padding: 28px;
-      transition: all 0.25s;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.02);
-    }
-
-    .region-card:hover {
-      border-color: rgba(26,67,49,0.25);
-      background: var(--bg2);
-      box-shadow: 0 10px 24px rgba(0,0,0,0.06);
-    }
-
-    .region-flag {
-      font-size: 32px;
-      margin-bottom: 14px;
-    }
-
-    .region-name {
-      font-size: 16px;
-      font-weight: 700;
-      margin-bottom: 4px;
-    }
-
-    .region-body {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--green);
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      margin-bottom: 10px;
-    }
-
-    .region-desc {
-      font-size: 13px;
-      color: var(--muted);
-      line-height: 1.6;
-    }
-
     /* ── LEGAL LINKS ── */
     .legal-section {
       text-align: center;
@@ -747,34 +630,6 @@
       line-height: 1.6;
     }
 
-    /* ── SCORE MOCK UI ── */
-    .score-demo {
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
-      justify-content: center;
-      margin-top: 56px;
-    }
-
-    .score-chip {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--card);
-      border: 1px solid var(--card-border);
-      border-radius: 100px;
-      padding: 8px 18px;
-      font-size: 14px;
-      font-weight: 600;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
-    }
-
-    .score-chip-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-    }
-
     /* ── RESPONSIVE ── */
     @media (max-width: 680px) {
       nav { padding: 16px 20px; }
@@ -794,7 +649,6 @@
     </a>
     <ul class="nav-links">
       <li><a href="#features">Features</a></li>
-      <li><a href="#regulatory">Regulatory</a></li>
       <li><a href="#legal">Legal</a></li>
     </ul>
     <div class="nav-cta">
@@ -831,19 +685,19 @@
         
         <div class="stats-row">
           <div class="stat-item">
-            <div class="stat-value">0–100</div>
-            <div class="stat-label">Safety Score Range</div>
+            <div class="stat-value">0 to 100</div>
+            <div class="stat-label">Score Range</div>
           </div>
           <div class="stat-item">
-            <div class="stat-value">4</div>
-            <div class="stat-label">Regulatory Bodies</div>
+            <div class="stat-value">7</div>
+            <div class="stat-label">Seed Oils Checked</div>
           </div>
           <div class="stat-item">
-            <div class="stat-value">18<span>+</span></div>
-            <div class="stat-label">Allergen Filters</div>
+            <div class="stat-value">12</div>
+            <div class="stat-label">Allergen Groups</div>
           </div>
           <div class="stat-item">
-            <div class="stat-value">11</div>
+            <div class="stat-value">5<span>+</span></div>
             <div class="stat-label">Diet Preferences</div>
           </div>
         </div>
@@ -860,140 +714,63 @@
     <div class="features-header">
       <div class="section-label">What PureScan Analyzes</div>
       <h2 class="section-title">Explore food ingredients,<br />additives, and more.</h2>
-      <p class="section-subtitle">Our AI engine breaks down every ingredient with scientific reasoning, regulatory context, and personalized risk assessment.</p>
+      <p class="section-subtitle">PureScan reads a product's ingredient list and nutrition information, then shows what it finds.</p>
     </div>
 
     <div class="features-grid">
       <div class="feature-card">
-        <div class="feature-icon">🔬</div>
-        <h3 class="feature-title">Ingredient Risk Breakdown</h3>
-        <div class="feature-desc">Every ingredient classified as No Risk, Negligible, Low, Moderate, or High — with scientific rationale and E-number references.</div>
+        <div class="feature-icon">📋</div>
+        <h3 class="feature-title">Ingredient List</h3>
+        <div class="feature-desc">See the full ingredient list on record for a product before you buy.</div>
       </div>
       <div class="feature-card">
-        <div class="feature-icon">🧪</div>
-        <h3 class="feature-title">Harmful Additive Detection</h3>
-        <div class="feature-desc">Automatically flags additives red-listed or under review by the FDA, EFSA, FSA, or Health Canada depending on your region.</div>
+        <div class="feature-icon">🏷️</div>
+        <h3 class="feature-title">Additive Check</h3>
+        <div class="feature-desc">Looks for common colors, sweeteners and preservatives in the ingredient list.</div>
       </div>
       <div class="feature-card">
         <div class="feature-icon">🌿</div>
-        <h3 class="feature-title">Seed Oil Scanner</h3>
-        <div class="feature-desc">Detects canola, soybean, sunflower, corn, safflower, grapeseed, and cottonseed oils — a critical flag for health-conscious users.</div>
+        <h3 class="feature-title">Seed Oil Check</h3>
+        <div class="feature-desc">Looks for canola, soybean, sunflower, corn, safflower, grapeseed and cottonseed oil in the ingredient list.</div>
       </div>
       <div class="feature-card">
-        <div class="feature-icon">⚠️</div>
-        <h3 class="feature-title">Heavy Metal Risk Assessment</h3>
-        <div class="feature-desc">Estimates potential exposure to Lead, Cadmium, Arsenic, and Mercury — calibrated against FDA action levels and EU standards.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">📦</div>
-        <h3 class="feature-title">Packaging Risk Analysis</h3>
-        <div class="feature-desc">Material type, BPA concerns, microplastic leaching potential, recyclability grade, and environmental impact summary.</div>
+        <div class="feature-icon">🥜</div>
+        <h3 class="feature-title">Allergen Information</h3>
+        <div class="feature-desc">Shows allergen details on record for a product. If you have an allergy, always check the current package.</div>
       </div>
       <div class="feature-card">
         <div class="feature-icon">🏢</div>
-        <h3 class="feature-title">Conglomerate Ownership</h3>
-        <div class="feature-desc">Transparent parent-company ownership chain so you know exactly who makes what you're buying — powered by Wikidata.</div>
+        <h3 class="feature-title">Brand Ownership</h3>
+        <div class="feature-desc">See the likely parent company behind a brand. Suggested by AI and public data, so it can be wrong.</div>
       </div>
       <div class="feature-card">
         <div class="feature-icon">🍽️</div>
-        <h3 class="feature-title">NOVA Processing Level</h3>
-        <div class="feature-desc">Classifies every product on the NOVA scale (1–4), from whole foods to ultra-processed — a key global nutrition research standard.</div>
+        <h3 class="feature-title">Processing Check</h3>
+        <div class="feature-desc">Shows when a product looks ultra-processed, based on the NOVA scale, if there is enough data.</div>
       </div>
       <div class="feature-card">
-        <div class="feature-icon">✅</div>
-        <h3 class="feature-title">Safer Alternatives</h3>
-        <div class="feature-desc">Every scan surfaces 2–3 real-world product alternatives with higher safety scores when your scanned item scores poorly.</div>
+        <div class="feature-icon">🔁</div>
+        <h3 class="feature-title">Other Options</h3>
+        <div class="feature-desc">See other products in the same category when PureScan finds a better match. Not every scan has one.</div>
       </div>
       <div class="feature-card">
         <div class="feature-icon">🎯</div>
-        <h3 class="feature-title">Personalized Profile</h3>
-        <div class="feature-desc">Set your dietary preferences, allergens, region, and product categories — and every scan is calibrated specifically for you.</div>
+        <h3 class="feature-title">Your Preferences</h3>
+        <div class="feature-desc">Tell PureScan your diet and allergens so results reflect what matters to you.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">ℹ️</div>
+        <h3 class="feature-title">What a Scan Can't Tell You</h3>
+        <div class="feature-desc">PureScan reads labels. It does not test food, so it can't measure heavy metals, microplastics or other contaminants.</div>
       </div>
     </div>
   </section>
 
-  <!-- CONCERN LEVELS -->
-  <div class="concern-section">
-    <div class="concern-inner">
-      <div class="section-label">Concern System</div>
-      <h2 class="section-title">Instant visual clarity<br />at a glance.</h2>
-      <p class="section-subtitle">PureScan's color-coded concern system makes risk immediately understandable — no decoding required.</p>
-
-      <div class="concern-grid">
-        <div class="concern-card">
-          <div class="concern-dot low"></div>
-          <div>
-            <div class="concern-info-label low">Low Concern</div>
-            <div class="concern-info-desc">Product meets clean standards — ingredients are generally recognized as safe with no significant flags for your profile.</div>
-          </div>
-        </div>
-        <div class="concern-card">
-          <div class="concern-dot medium"></div>
-          <div>
-            <div class="concern-info-label medium">Medium Concern</div>
-            <div class="concern-info-desc">Some additives or processing methods warrant attention. Use with awareness depending on your sensitivities.</div>
-          </div>
-        </div>
-        <div class="concern-card">
-          <div class="concern-dot high"></div>
-          <div>
-            <div class="concern-info-label high">High Concern</div>
-            <div class="concern-info-desc">Contains ingredients flagged by major regulatory bodies or our AI as posing notable health or safety concerns.</div>
-          </div>
-        </div>
-        <div class="concern-card">
-          <div class="concern-dot unknown"></div>
-          <div>
-            <div class="concern-info-label unknown">Unknown</div>
-            <div class="concern-info-desc">Insufficient data to assess — product information may be incomplete or the ingredient list could not be verified.</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="score-demo">
-        <div class="score-chip"><div class="score-chip-dot" style="background:var(--green)"></div> Safety Score: 91</div>
-        <div class="score-chip"><div class="score-chip-dot" style="background:var(--yellow)"></div> Safety Score: 52</div>
-        <div class="score-chip"><div class="score-chip-dot" style="background:var(--red)"></div> Safety Score: 23</div>
-        <div class="score-chip">🌾 NOVA Level 1 – Whole Food</div>
-        <div class="score-chip">⚡ Ultra-Processed (NOVA 4)</div>
-        <div class="score-chip" style="color:#00aa55">✓ Seed Oil Free</div>
-        <div class="score-chip" style="color:var(--red)">⚠ Contains Seed Oils</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- REGULATORY BODIES -->
-  <section id="regulatory">
-    <div class="section-label">Regulatory Coverage</div>
-    <h2 class="section-title">Globally calibrated<br />safety standards.</h2>
-    <p class="section-subtitle">PureScan maps your scan results against the actual regulatory frameworks that govern what's in your food and personal care products.</p>
-
-    <div class="regions-grid">
-      <div class="region-card">
-        <div class="region-flag">🇺🇸</div>
-        <div class="region-name">United States</div>
-        <div class="region-body">FDA</div>
-        <div class="region-desc">Food and Drug Administration standards including 21 CFR, GRAS classifications, action levels for heavy metals, and additive approval status.</div>
-      </div>
-      <div class="region-card">
-        <div class="region-flag">🇪🇺</div>
-        <div class="region-name">European Union</div>
-        <div class="region-body">EFSA</div>
-        <div class="region-desc">European Food Safety Authority opinions, EU permitted additive lists, E-number classifications, and REACH chemical regulations.</div>
-      </div>
-      <div class="region-card">
-        <div class="region-flag">🇬🇧</div>
-        <div class="region-name">United Kingdom</div>
-        <div class="region-body">FSA</div>
-        <div class="region-desc">Food Standards Agency post-Brexit guidance, retained EU law classifications, and UK-specific food additive approvals.</div>
-      </div>
-      <div class="region-card">
-        <div class="region-flag">🇨🇦</div>
-        <div class="region-name">Canada</div>
-        <div class="region-body">Health Canada</div>
-        <div class="region-desc">Health Canada's List of Permitted Food Additives, maximum levels, and Natural Health Products Directorate classifications.</div>
-      </div>
-    </div>
+  <!-- DATA SOURCES -->
+  <section id="data" style="padding-top: 0; padding-bottom: 0;">
+    <div class="section-label">Data Sources</div>
+    <h2 class="section-title">Where the data comes from.</h2>
+    <p class="section-subtitle">Product records come from Open Food Facts and our own database, and can be incomplete or out of date. Check the package when it matters.</p>
   </section>
 
   <!-- LEGAL LINKS -->
