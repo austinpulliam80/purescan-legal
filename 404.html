@@ -13,30 +13,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Page Not Found - PureScan</title>
-    <!-- Tailwind CDN for Rapid Mobile UI Styling -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        pureGreen: '#22c55e'
-                    }
-                }
-            }
-        }
-    </script>
+    <meta name="robots" content="noindex">
+    <link rel="icon" type="image/png" href="/tt-assets/favicon.png">
+    <style>
+        body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #FCF7EE; color: #1A2B22; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; }
+        #error { text-align: center; padding: 40px 24px; width: 100%; max-width: 448px; box-sizing: border-box; }
+        h1 { font-size: 24px; margin: 0 0 8px; }
+        p { color: #4F6D5C; margin: 0 0 32px; }
+        .btn { display: inline-block; background: #1A4331; color: #FCF7EE; padding: 12px 32px; border-radius: 999px; font-weight: 700; text-decoration: none; }
+        .btn:hover { background: #122E22; }
+        .store { margin: 24px 0 0; font-size: 14px; }
+        .store a { color: #1A4331; }
+    </style>
 </head>
-<body class="bg-gray-50 antialiased font-sans flex flex-col items-center justify-center min-h-screen">
+<body>
 
     <!-- Not Found -->
-    <div id="error" class="text-center p-10 w-full max-w-md">
-        <div class="w-20 h-20 bg-gray-200 rounded-full flex items-center justify-center mx-auto mb-6">
-            <svg class="w-10 h-10 text-gray-400" fill="currentColor" viewBox="0 0 24 24"><path d="M11 15h2v2h-2v-2zm0-8h2v6h-2V7zm.99-5C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/></svg>
-        </div>
-        <h1 class="text-2xl font-bold text-gray-900 mb-2">Page Not Found</h1>
-        <p class="text-gray-500 mb-8">The page you are looking for does not exist, or the link is invalid.</p>
-        <a href="https://pure-scan.app" class="inline-block bg-pureGreen text-white px-8 py-3 rounded-full font-bold shadow hover:bg-green-600 transition-colors">Go to PureScan</a>
+    <div id="error">
+        <h1>Page Not Found</h1>
+        <p>The page you are looking for does not exist, or the link is invalid.</p>
+        <a href="https://pure-scan.app/" class="btn">Go to PureScan</a>
+        <p class="store"><a href="https://apps.apple.com/app/pure-scan-ingredient-checker/id6758033301">Download on the App Store</a></p>
     </div>
 </body>
 </html>
