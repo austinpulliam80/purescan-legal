@@ -1,0 +1,36 @@
+# Pure Scan
+
+> Pure Scan (also written PureScan) is a food scanner app and ingredient checker for iPhone. Scan a food barcode to see the ingredient list, additives, seed oils, allergen information, a processing check based on the NOVA scale, and the likely parent company behind the brand. A paid subscription is required to scan.
+
+## Key facts (as of 2026-11-10)
+
+- Full App Store name: Pure Scan: Ingredient Checker. App Store id 6758033301.
+- Platform: iPhone, iOS 17.6 or later. There is no Android app.
+- Language: English.
+- US price: $34.99 a year or $9.99 a month. The yearly plan starts with a 3-day free trial for new subscribers. The monthly plan has no trial. Prices can differ by country.
+- Data sources: Open Food Facts and Pure Scan's own database. Records can be incomplete or out of date.
+- Pure Scan: Ingredient Checker is not affiliated with other apps that use similar names.
+
+## What a scan shows
+
+- The ingredient list on record for the product.
+- Common colors, sweeteners and preservatives found in that list.
+- Seed oils found in that list: canola, soybean, sunflower, corn, safflower, grapeseed and cottonseed oil.
+- Allergen details on record for the product.
+- The likely parent company behind the brand. This is suggested by AI and public data and can be wrong.
+- Whether the product looks ultra-processed on the NOVA scale, when there is enough data.
+- Other products in the same category, when a better match is found. Not every scan has one.
+- Results that reflect the diet and allergen preferences the user sets.
+
+## What Pure Scan does not do
+
+- It reads labels. It does not test food, so it cannot measure heavy metals, microplastics or other contaminants.
+- It does not give medical advice.
+- A missing allergen warning is not a guarantee. People with allergies should always check the current package.
+
+## Pages
+
+- [Home](https://pure-scan.app/): what the app checks and where its data comes from.
+- [Terms of Service](https://pure-scan.app/terms.html)
+- [Privacy Policy](https://pure-scan.app/privacy.html)
+- [App Store listing](https://apps.apple.com/us/app/pure-scan-ingredient-checker/id6758033301)
