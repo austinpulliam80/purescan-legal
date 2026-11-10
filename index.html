@@ -25,10 +25,49 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "PureScan",
-      "alternateName": "Pure Scan",
-      "url": "https://pure-scan.app/"
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://pure-scan.app/#organization",
+          "name": "PureScan",
+          "alternateName": "Pure Scan",
+          "url": "https://pure-scan.app/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://pure-scan.app/tt-assets/app-icon.png",
+            "width": 512,
+            "height": 512
+          },
+          "sameAs": [
+            "https://www.instagram.com/app.purescan/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://pure-scan.app/#website",
+          "name": "PureScan",
+          "alternateName": "Pure Scan",
+          "url": "https://pure-scan.app/",
+          "inLanguage": "en",
+          "publisher": { "@id": "https://pure-scan.app/#organization" }
+        },
+        {
+          "@type": "MobileApplication",
+          "@id": "https://pure-scan.app/#app",
+          "name": "Pure Scan: Ingredient Checker",
+          "alternateName": ["Pure Scan", "PureScan"],
+          "url": "https://pure-scan.app/",
+          "description": "Food scanner app and ingredient checker for iPhone. Scan a food barcode to see ingredients, additives, allergens and brand ownership. A subscription is required for scanning and analysis.",
+          "operatingSystem": "iOS 17.6 or later",
+          "applicationCategory": "HealthApplication",
+          "inLanguage": "en",
+          "image": "https://pure-scan.app/tt-assets/app-icon.png",
+          "installUrl": "https://apps.apple.com/us/app/pure-scan-ingredient-checker/id6758033301",
+          "sameAs": "https://apps.apple.com/us/app/pure-scan-ingredient-checker/id6758033301",
+          "isAccessibleForFree": false,
+          "publisher": { "@id": "https://pure-scan.app/#organization" }
+        }
+      ]
     }
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
