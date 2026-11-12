@@ -339,10 +339,11 @@
       <li>Your food preferences. These can include allergies, a pregnancy choice and religious diet choices such as Halal or Kosher.</li>
       <li>Your scan history: the products you scan and their results.</li>
       <li>Your email address, if you sign in with Apple (version 1.0.8 and later).</li>
-      <li>Usage statistics, for example the number of scans, and purchase events. These are linked to the account ID the app creates for you.</li>
+      <li>Usage statistics, for example the number of scans, your subscription status, and purchase events. These are linked to the account ID the app creates for you.</li>
+      <li>A device identifier and basic device details (model, iOS version, language, time zone), and your IP address, which shows roughly where you are.</li>
       <li>The area shown on the Shop map, if you allow location (version 1.0.8 and later). It is sent to our servers to find nearby stores and is not saved.</li>
       </ul>
-      <p>This website uses Google Analytics, which sets cookies, to count visits.</p>
+      <p>This website uses Google Analytics, which sets cookies, to count visits, and loads fonts from Google.</p>
 
       <h2>2. How We Use Information</h2>
       <p>We use this information to:</p>
@@ -355,7 +356,7 @@
 
       <h2>3. Services We Use</h2>
       <ul>
-      <li>Label photos: when you scan a label by photo, or scan a barcode for a product with no ingredient list on file, the camera image is sent to a third-party AI service (Google Gemini, through OpenRouter) to read the text on the label. We do not keep the photo on our servers.</li>
+      <li>Label photos: when you scan a label by photo, or scan a barcode for a product with no ingredient list on file, the camera image is sent to a third-party AI service (Google Gemini and OpenAI models, through OpenRouter) to read the text on the label. We do not keep the photo on our servers. The AI service may keep the photo for a limited time under its own terms. In version 1.0.7, your diet and allergy choices and the pregnancy setting are sent with the photo so the result can be scored. From version 1.0.8 only the photo is sent.</li>
       <li>Product lookups: the barcode or brand you scan is sent to Open Food Facts, Wikidata and the AI service to find the product and the company behind it.</li>
       <li>Our database runs on Supabase.</li>
       <li>Usage statistics are processed by PostHog.</li>
@@ -371,7 +372,7 @@
       <h2>6. Your Rights</h2>
       <ul>
       <li>Export: in the app, open Privacy &amp; Security to export your scan history as a file.</li>
-      <li>Delete: from version 1.0.8, Delete Account in Privacy &amp; Security removes your profile, scan history and food preferences from our servers and from your phone. Earlier versions can only delete what is on your phone.</li>
+      <li>Delete: from version 1.0.8, Delete Account in Privacy &amp; Security removes your profile, scan history and food preferences from our servers and from your phone. Earlier versions can only delete what is on your phone. Usage statistics held by PostHog and Superwall are not removed by Delete Account. Write to us to have them removed.</li>
       <li>In any version, you can ask us to delete the data on our servers by writing to the address below.</li>
       <li>Data Usage Consent in Privacy &amp; Security controls whether label facts the app reads may be submitted for review.</li>
       </ul>
