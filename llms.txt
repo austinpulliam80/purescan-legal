@@ -2,12 +2,12 @@
 
 > Pure Scan (also written PureScan) is a food scanner app and ingredient checker for iPhone. Scan a food barcode to see the ingredient list, additives, seed oils, allergen information, a processing check based on the NOVA scale, and the likely parent company behind the brand. A paid subscription is required to scan.
 
-## Key facts (as of 2026-11-10)
+## Key facts (as of 2026-11-12)
 
 - Full App Store name: Pure Scan: Ingredient Checker. App Store id 6758033301.
 - Platform: iPhone, iOS 17.6 or later. There is no Android app.
 - Language: English.
-- US price: $34.99 a year or $9.99 a month. The yearly plan starts with a 3-day free trial for new subscribers. The monthly plan has no trial. Prices can differ by country.
+- US price: $34.99 a year or $9.99 a month. The $34.99 yearly plan starts with a 3-day free trial for new subscribers. The monthly plan has no trial. The app may also show a discounted yearly offer ($19.99 in the US) with no trial. Prices can differ by country.
 - Data sources: Open Food Facts and Pure Scan's own database. Records can be incomplete or out of date.
 - Pure Scan: Ingredient Checker is not affiliated with other apps that use similar names.
 
