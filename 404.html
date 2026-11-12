@@ -14,6 +14,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Page Not Found - PureScan</title>
     <meta name="robots" content="noindex">
+    <meta name="apple-itunes-app" content="app-id=6758033301" />
     <link rel="icon" type="image/png" href="/tt-assets/favicon.png">
     <style>
         body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #FCF7EE; color: #1A2B22; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; }
@@ -30,10 +31,23 @@
 
     <!-- Not Found -->
     <div id="error">
-        <h1>Page Not Found</h1>
-        <p>The page you are looking for does not exist, or the link is invalid.</p>
-        <a href="https://pure-scan.app/" class="btn">Go to PureScan</a>
-        <p class="store"><a href="https://apps.apple.com/app/pure-scan-ingredient-checker/id6758033301">Download on the App Store</a></p>
+        <h1 id="nf-title">Page Not Found</h1>
+        <p id="nf-text">The page you are looking for does not exist, or the link is invalid.</p>
+        <a id="nf-button" href="https://pure-scan.app/" class="btn">Go to PureScan</a>
+        <p class="store"><a id="nf-link" href="https://apps.apple.com/app/pure-scan-ingredient-checker/id6758033301">Download on the App Store</a></p>
     </div>
+    <script>
+      // Links the app shares look like /scan/<id>. There is no web page for a scan,
+      // so say that and lead with the App Store.
+      if (location.pathname.indexOf('/scan/') === 0) {
+        var store = document.getElementById('nf-link').href;
+        document.getElementById('nf-title').textContent = 'This scan was shared from Pure Scan.';
+        document.getElementById('nf-text').textContent = 'Shared scans do not open on the web. Get the app to scan the product yourself.';
+        document.getElementById('nf-button').href = store;
+        document.getElementById('nf-button').textContent = 'Download on the App Store';
+        document.getElementById('nf-link').href = 'https://pure-scan.app/';
+        document.getElementById('nf-link').textContent = 'Go to PureScan';
+      }
+    </script>
 </body>
 </html>
