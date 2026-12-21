@@ -1,0 +1,172 @@
+/* Pure Scan's food label library */
+.library .mast nav [aria-current] {text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .38em}
+.library .rail {max-width: 1240px; margin-inline: max(var(--gutter), (100% - 1240px)/2)}
+.library main {overflow: clip}
+.cover, .heading {border-top: 1px solid var(--line)}
+.library h1 {font-size: clamp(3.6rem, 7.3vw, 7rem); letter-spacing: -.052em; line-height: 1; margin-left: -.035em; text-wrap: balance}
+.library h2 {line-height: 1.08; text-wrap: balance}
+.library .lede {max-width: 54ch; font-size: clamp(1.12rem, 1.64vw, 1.48rem); text-wrap: pretty}
+.overline {font-weight: 680; font-size: .79rem; letter-spacing: .14em; text-transform: uppercase}
+.library main a:not(.entry,.see,.oat):hover {text-decoration-thickness: 2px}
+.library article p, .entry {text-wrap: pretty}
+.library .heading {padding-block: 22px clamp(34px, 3.6vw, 60px)}
+.crumb, .crumb a, .print, .stamp, .see, .finder, .lookup, .oat, .oat span:last-child {display: flex; align-items: center; gap: 10px}
+.crumb, .see, .finder, .oat {justify-content: space-between}
+.crumb a, .print {font-size: .96rem; font-weight: 600; letter-spacing: -.015em; text-decoration: none; padding: .45em 0}
+.crumb a:hover, .print:hover {text-decoration: underline; text-underline-offset: .2em}
+.crumb svg {width: 1.25em}
+.crumb a svg {transform: rotate(180deg)}
+.heading h1 {margin-top: clamp(30px, 3.7vw, 60px); margin-bottom: .15em}
+.library .credit {font-size: .9rem; color: #456054; text-align: left; margin-top: 1.1rem}
+.compare {background: var(--pine); color: var(--paper); padding-block: clamp(42px, 4vw, 66px) clamp(48px, 5vw, 80px)}
+.compare .overline {color: var(--pigment)}
+.compare h2 {font-size: clamp(2.4rem, 4vw, 4rem); margin: .4em 0 .7em}
+.pair {display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(28px, 4vw, 66px); row-gap: 23px}
+.case {display: grid; grid-row: span 2; grid-template-rows: subgrid}
+.case > p {font-size: clamp(1.04rem, 1.35vw, 1.28rem); line-height: 1.53; max-width: 47ch; color: #f2f2de; letter-spacing: -.014em}
+.slip {position: relative; background: #fffcf1; color: #182a1d; padding: clamp(20px, 2.1vw, 33px) clamp(22px, 2.35vw, 35px); box-shadow: 0 5px 12px #04170930}
+.slip::before, .slip::after {content: ""; position: absolute; top: 0; bottom: 0; width: 5px; background: inherit; mask: conic-gradient(from 45deg at left, #000 90deg, transparent 0) 0 0 / 5px 10px repeat-y}
+.slip::before {left: -4.75px}
+.slip::after {right: -4.75px; transform: rotate(180deg)}
+.stamp {font-size: clamp(.98rem, 1.3vw, 1.2rem); line-height: 1.2; font-weight: 680; letter-spacing: -.015em; padding-bottom: .8em; border-bottom: 1.5px solid; margin-bottom: .85em}
+.stamp span {display: grid; place-items: center; width: 1.66em; height: 1.66em; font-size: .9em; font-weight: 780; border: 1.5px solid; border-radius: 50%; flex: none}
+.stamp i {margin-left: auto; height: 1.28em; width: 3.3em; background: repeating-linear-gradient(90deg, currentColor 0 1px, transparent 1px 4px, currentColor 4px 7px, transparent 7px 9px, currentColor 9px 11px, transparent 11px 15px, currentColor 15px 16px, transparent 16px 18px)}
+.slip p {font-size: clamp(1.12rem, 1.64vw, 1.53rem); line-height: 1.44; letter-spacing: -.024em}
+.slip b {text-transform: uppercase; font-size: .72em; letter-spacing: .05em; font-weight: 820; margin-right: .32em}
+.slip mark {background: linear-gradient(177deg, transparent 9%, var(--pigment) 10% 90%, transparent 91%); color: inherit; font-weight: 650; padding: 0 .1em; box-decoration-break: clone; -webkit-box-decoration-break: clone}
+.notes {display: grid; grid-template-columns: 58% 32%; justify-content: space-between; align-items: start; padding-block: clamp(56px,6vw,94px)}
+.answers h2, .more h2, #empty h2 {font-size: clamp(2.1rem, 3.1vw, 3.3rem)}
+.answers section + section {margin-top: 2.65rem}
+.answers p {font-size: clamp(1.08rem, 1.38vw, 1.27rem); line-height: 1.66; letter-spacing: -.012em; margin-top: 1rem}
+.notes aside {border-top: 1px solid var(--line); padding-top: 1.4rem}
+.notes aside h2 {font: 650 1.05rem/1.4 "DM Sans", sans-serif; letter-spacing: -.01em}
+.notes ul, #terms {list-style: none; padding: 0; margin: 0}
+.notes li {margin-top: 1rem; line-height: 1.55}
+.notes li a {text-decoration-color: #638170}
+.address {display: none}
+.more {padding: 0 0 5rem}
+.more h2 {margin-bottom: .5em}
+.see {border-top: 1px solid var(--line); padding-block: 1em; font-weight: 570; font-size: 1.2rem; text-decoration: none; letter-spacing: -.025em}
+.see svg, .entry svg, .oat svg {flex: none; transition: transform .2s ease}
+.see:hover svg, .entry:hover svg, .oat:hover svg {transform: translateX(4px)}
+.see:hover span, .oat:hover span:last-child {text-decoration: underline; text-decoration-thickness: 1px}
+.more p {margin-top: 2rem; font-size: .98rem}
+
+/* A spread of specimen labels above the alphabetical index */
+.catalog {padding-bottom: 5rem}
+.cover {display: grid; grid-template-columns: 58% 42%; align-items: center; padding: clamp(55px, 5.3vw, 90px) 0}
+.cover h1 {font-size: min(6.75vw, 6.1rem); margin-block: .36em .2em}
+.cover .lede {max-width: 40ch}
+.deck {position: relative; isolation: isolate; height: clamp(210px,19vw,284px); width: 84%; margin-inline: auto; transform: translateY(-4%)}
+.deck > div {position: absolute; top: 0; width: 88%; left: 1%; transform: rotate(-8deg)}
+.deck > div:nth-child(2) {top: 16%; left: 16%; transform: rotate(6deg)}
+.deck > div:last-child {top: 40%; left: 4%; transform: rotate(-3deg)}
+.deck .slip {background: var(--pigment); padding: 1.1em 1.4em; box-shadow: 0 7px 16px #32190f25}
+.deck .slip p {font-size: clamp(.9rem, 1.34vw, 1.27rem)}
+.deck .stamp {font-size: clamp(.87rem, 1.15vw, 1.16rem); margin-bottom: .6em; padding-bottom: .6em}
+.deck mark {--pigment: #fff8da}
+.finder {gap: 1rem; padding-bottom: 1.8rem}
+.lookup {border: 1px solid #64796b; border-radius: 100px; padding: 0 1.35rem; width: min(100%, 35rem); background: #fffef9}
+.lookup:focus-within {outline: 3px solid #165fc8; outline-offset: 3px}
+.lookup input {min-width: 0; flex: 1; font-size: 1.06rem; border: 0; padding: 1rem 0; outline: none; background: none; appearance: none}
+.lookup input::placeholder {color: #53675c; opacity: 1}
+.lookup input::-webkit-search-cancel-button {display: none}
+.reset {font-weight: 630; text-decoration: underline; text-underline-offset: .18em; padding-block: .45rem}
+#count {font-size: .96rem; white-space: nowrap}
+#empty {padding-block: 2rem}
+.entry {display: grid; align-items: center; grid-template-columns: 32% auto 17% 24px; gap: 1.1rem; border-top: 1px solid var(--line); padding-block: 1.7rem; text-decoration: none; font-size: clamp(1rem, 1.3vw, 1.24rem); letter-spacing: -.016em}
+.entry:focus-visible {outline-offset: 1px}
+.term {font-family: var(--display); font-size: clamp(2rem, 3vw, 3.15rem); line-height: 1.08; font-weight: 460; letter-spacing: -.035em; position: relative; justify-self: start; isolation: isolate; padding-top: .13em}
+.term::before {content:""; position: absolute; inset: 58% -.05em .16em; z-index: -1; background-color: var(--pigment); transform: rotate(-1.3deg); transition: inset .18s}
+.entry:is(:hover,:focus-visible) .term::before {inset: 9% -.05em .12em}
+.kind {font-size: .9rem; color: #456054}
+.oat {margin-top: 3.5rem; padding: 1.9rem 2rem; background: #f2ead5; text-decoration: none; flex-wrap: wrap}
+.oat span:last-child {font: 480 clamp(1.6rem, 2vw, 2.15rem)/1.22 var(--display); letter-spacing: -.03em}
+
+@media (max-width: 960px) {
+  .cover {grid-template-columns: 56% 44%}
+  .cover h1 {font-size: 6.35vw}
+  .deck {width: 92%}
+  .deck .slip {padding: .9em 1.1em}
+  .entry {grid-template-columns: 33% auto 16% 24px; gap: .65rem}
+}
+@media (max-width: 760px) {
+  .library .mast .rail {margin-inline: var(--gutter)}
+  .cover {display: block; padding: 2.15rem 0 1.6rem}
+  .cover h1 {font-size: min(11.2vw, 4.5rem); margin: .48em 0 .3em -.025em}
+  .deck {width: min(76vw, 315px); height: 202px; margin: 2rem auto .5rem; transform: none}
+  .deck .slip {padding: .8em 1em}
+  .deck .stamp {font-size: .83rem}
+  .deck .slip p {font-size: .94rem}
+  .overline {font-size: .72rem}
+  .finder {display: block; padding-bottom: .72rem}
+  .lookup {padding: 0 1rem; width: 100%}
+  .lookup input {font-size: 1rem; padding-block: .87rem}
+  #count {display: block; font-size: .88rem; margin-top: .96rem}
+  .entry {grid-template-columns: auto max-content 19px; gap: .65rem; padding-block: 1.25rem; font-size: 1rem}
+  .term {font-size: clamp(1.72rem, 7.2vw, 2.12rem)}
+  .kind {font-size: .81rem}
+  .entry span:nth-child(2) {grid-row: 2; grid-column: 1/-1}
+  .catalog, .more {padding-bottom: 3.2rem}
+  .oat {margin-top: 1.9rem; padding: 1.45rem}
+  .oat span:last-child {justify-content: space-between; width: 100%}
+  .library .heading {padding-block: .9rem 2rem}
+  .crumb, .crumb > * {gap: 6px}
+  .crumb a, .print {font-size: .89rem}
+  .heading h1 {font-size: min(11.75vw, 4.25rem); margin: .72em 0 .27em -.035em}
+  .library .credit {font-size: .84rem}
+  .compare {padding-block: 2.3rem}
+  .compare h2 {font-size: 2.09rem; margin-block: .52em .8em}
+  .pair, .notes {grid-template-columns: 1fr; row-gap: 2.1rem}
+  .case {display: block}
+  .case > p {margin-top: 1rem}
+  .slip {margin-inline: 4px; padding: 1.2rem}
+  .notes {padding-block: 2.9rem}
+  .answers p {margin-top: .85rem}
+  .answers section + section {margin-top: 2rem}
+  .notes aside {padding-top: 1.15rem}
+  .see {font-size: 1.08rem}
+}
+@media (max-width: 374px) {
+  .kind {font-size: .76rem}
+  .entry {grid-template-columns: 1fr 20px}
+  .kind {grid-row: 3; grid-column: 1/-1}
+  .deck {height: 211px}
+  .stamp i {width: 2rem}
+  .crumb a, .print {font-size: .8rem}
+}
+@page {size: auto; margin: 14mm}
+@media print {
+  :root {background: white; color: #111; --gutter: 0}
+  .library .mast, .skip, .print, .more, .library footer, .deck, .finder, .oat, dialog, #empty {display: none !important}
+  .library main {overflow: visible}
+  .library .rail {margin: 0; max-width: none}
+  .library .heading, .cover {padding: 0 0 12pt; border: 0; display: block}
+  .crumb a {font-size: 10pt; padding: 0}
+  .crumb a svg {display: none}
+  .library h1 {font-size: 33pt; margin: 12pt 0 4pt}
+  .library .lede {font-size: 12pt; max-width: none}
+  .library .credit {font-size: 9pt; margin-top: 5pt}
+  .compare {background: none; color: #111; border-block: 1px solid; padding-block: 14pt}
+  .compare .overline {color: inherit; font-size: 8pt}
+  .library h2 {font-size: 18pt; margin: 0 0 6pt}
+  .compare h2 {margin: 6pt 0 9pt}
+  .pair {grid-template-columns: 1fr 1fr; gap: 8pt 14pt}
+  .case {display: grid}
+  .case > p, .answers p, .slip p {font-size: 11pt; line-height: 1.42; margin: 0; color: #111}
+  .slip {border: 1.1pt solid; box-shadow: none; padding: 9pt; margin: 0 1pt; background: none}
+  .slip::before, .slip::after, .stamp i {display: none}
+  .stamp {font-size: 10pt; margin-bottom: 6pt; padding-bottom: 5pt}
+  .slip mark {text-decoration: underline; font-weight: 700; background: none}
+  .notes {display: block; padding-block: 14pt 0}
+  .answers section + section, .notes aside {margin-top: 13pt}
+  .notes aside {padding-top: 7pt; font-size: 9pt; border-color: #333}
+  .notes aside h2 {font-size: 11pt}
+  .notes li {display: inline; line-height: 1.6}
+  .notes li + li::before {content: "  /  "}
+  .address {display: block; font-weight: bold; margin-top: 8pt}
+  .entry, #terms [hidden] {display: grid !important; grid-template-columns: 30% 48% 18%; gap: 2%; font-size: 10pt; padding-block: 10pt}
+  .entry svg {display: none}
+  .entry span {grid-row: auto !important; grid-column: auto !important}
+  .term {font-size: 16pt}
+}
