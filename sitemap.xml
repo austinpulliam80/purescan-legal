@@ -2,14 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://pure-scan.app/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://pure-scan.app/privacy.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://pure-scan.app/terms.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://pure-scan.app/how-to-read-an-ingredient-list/</loc>
+    <lastmod>2026-12-21</lastmod>
   </url>
 </urlset>

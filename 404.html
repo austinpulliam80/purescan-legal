@@ -2,7 +2,13 @@
 <html lang="en">
 <head>
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-514BHGE3MR"></script>
+    <script>
+    if (['pure-scan.app', 'www.pure-scan.app'].includes(location.hostname)) {
+      const analytics = document.createElement('script');
+      analytics.src = 'https://www.googletagmanager.com/gtag/js?id=G-514BHGE3MR';
+      document.head.append(analytics);
+    }
+  </script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
@@ -16,26 +22,20 @@
     <meta name="robots" content="noindex">
     <meta name="apple-itunes-app" content="app-id=6758033301" />
     <link rel="icon" type="image/png" href="/tt-assets/favicon.png">
-    <style>
-        body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #FCF7EE; color: #1A2B22; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; }
-        #error { text-align: center; padding: 40px 24px; width: 100%; max-width: 448px; box-sizing: border-box; }
-        h1 { font-size: 24px; margin: 0 0 8px; }
-        p { color: #4F6D5C; margin: 0 0 32px; }
-        .btn { display: inline-block; background: #1A4331; color: #FCF7EE; padding: 12px 32px; border-radius: 999px; font-weight: 700; text-decoration: none; }
-        .btn:hover { background: #122E22; }
-        .store { margin: 24px 0 0; font-size: 14px; }
-        .store a { color: #1A4331; }
-    </style>
+    <link rel="stylesheet" href="/assets/site.css">
 </head>
-<body>
-
-    <!-- Not Found -->
-    <div id="error">
-        <h1 id="nf-title">Page Not Found</h1>
-        <p id="nf-text">The page you are looking for does not exist, or the link is invalid.</p>
-        <a id="nf-button" href="https://pure-scan.app/" class="btn">Go to PureScan</a>
+<body class="lost">
+    <main id="error">
+        <a class="logo" href="/" aria-label="Pure Scan home"><svg class="mark" viewBox="0 0 40 40" width="39" height="39" aria-hidden="true">
+          <path d="M2 10V6Q2 2 6 2H10 M30 2H34Q38 2 38 6V10 M38 30V34Q38 38 34 38H30 M10 38H6Q2 38 2 34V30" stroke="currentColor" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+          <path fill="currentColor" d="M10 8c4 3.3 9.8 1.7 15 4.2 5.8 2.8 8.3 8.7 6.1 15.5C26 22 18 23.9 14.3 16.4 15.6 24.8 28 23 32.1 31a1.5 1.5 0 0 1-2.8 1.2c-.7-1.5-1.9-2.8-3.3-3.9C12.7 34.2 3.7 23.7 10 8Z"/>
+        </svg><span>Pure Scan</span></a>
+        <h1 id="nf-title">Page not found.</h1>
+        <p id="nf-text">The page you’re looking for may have moved.</p>
+        <a id="nf-button" href="/" class="pill">Go to Pure Scan</a>
         <p class="store"><a id="nf-link" href="https://apps.apple.com/app/pure-scan-ingredient-checker/id6758033301">Download on the App Store</a></p>
-    </div>
+        <p class="price">Free to download. Subscription required to scan.</p>
+    </main>
     <script>
       // Links the app shares look like /scan/<id>. There is no web page for a scan,
       // so say that and lead with the App Store.
@@ -45,8 +45,8 @@
         document.getElementById('nf-text').textContent = 'Shared scans do not open on the web. Get the app to scan the product yourself.';
         document.getElementById('nf-button').href = store;
         document.getElementById('nf-button').textContent = 'Download on the App Store';
-        document.getElementById('nf-link').href = 'https://pure-scan.app/';
-        document.getElementById('nf-link').textContent = 'Go to PureScan';
+        document.getElementById('nf-link').href = '/';
+        document.getElementById('nf-link').textContent = 'Go to Pure Scan';
       }
     </script>
 </body>

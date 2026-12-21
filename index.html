@@ -2,7 +2,13 @@
 <html lang="en">
 <head>
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-514BHGE3MR"></script>
+  <script>
+    if (['pure-scan.app', 'www.pure-scan.app'].includes(location.hostname)) {
+      const analytics = document.createElement('script');
+      analytics.src = 'https://www.googletagmanager.com/gtag/js?id=G-514BHGE3MR';
+      document.head.append(analytics);
+    }
+  </script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -13,20 +19,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="apple-itunes-app" content="app-id=6758033301" />
-  <title>Pure Scan: Food Scanner App &amp; Ingredient Checker | PureScan</title>
-  <meta name="description" content="Pure Scan is an iPhone food scanner app and ingredient checker. Scan a barcode for ingredients, additives, allergens and brand ownership. Subscription required." />
+  <title>Pure Scan – Food Scanner &amp; Ingredient Checker for iPhone</title>
+  <meta name="description" content="Check ingredients, spot seed oils and see who owns the brand with Pure Scan, a food scanner app for iPhone. Try two examples. In-app scans require a subscription." />
   <link rel="canonical" href="https://pure-scan.app/" />
   <link rel="icon" type="image/png" href="/tt-assets/favicon.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="PureScan" />
+  <meta property="og:site_name" content="Pure Scan" />
   <meta property="og:url" content="https://pure-scan.app/" />
-  <meta property="og:title" content="Pure Scan: Food Scanner App &amp; Ingredient Checker | PureScan" />
+  <meta property="og:title" content="Pure Scan – Food Scanner &amp; Ingredient Checker for iPhone" />
   <meta property="og:description" content="Food scanner app and ingredient checker for iPhone. Scan a food barcode to see ingredients, additives, allergens and brand ownership. Subscription required." />
-  <meta property="og:image" content="https://pure-scan.app/og-image.jpg" />
+  <meta property="og:image" content="https://pure-scan.app/og-image.jpg?v=2" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Pure Scan app home screen on an iPhone" />
+  <meta property="og:image:alt" content="Sunlight falling on a Pure Scan market bag with fresh bread, oats and orange juice." />
   <meta property="og:locale" content="en_US" />
   <meta name="twitter:card" content="summary_large_image" />
   <script type="application/ld+json">
@@ -36,8 +42,8 @@
         {
           "@type": "Organization",
           "@id": "https://pure-scan.app/#organization",
-          "name": "PureScan",
-          "alternateName": "Pure Scan",
+          "name": "Pure Scan",
+          "alternateName": "PureScan",
           "url": "https://pure-scan.app/",
           "logo": {
             "@type": "ImageObject",
@@ -52,17 +58,22 @@
         {
           "@type": "WebSite",
           "@id": "https://pure-scan.app/#website",
-          "name": "PureScan",
-          "alternateName": "Pure Scan",
+          "name": "Pure Scan",
+          "alternateName": "PureScan",
           "url": "https://pure-scan.app/",
           "inLanguage": "en",
-          "publisher": { "@id": "https://pure-scan.app/#organization" }
+          "publisher": {
+            "@id": "https://pure-scan.app/#organization"
+          }
         },
         {
           "@type": "MobileApplication",
           "@id": "https://pure-scan.app/#app",
           "name": "Pure Scan: Ingredient Checker",
-          "alternateName": ["Pure Scan", "PureScan"],
+          "alternateName": [
+            "Pure Scan",
+            "PureScan"
+          ],
           "url": "https://pure-scan.app/",
           "description": "Food scanner app and ingredient checker for iPhone. Scan a food barcode to see ingredients, additives, allergens and brand ownership. A subscription is required for scanning and analysis.",
           "operatingSystem": "iOS 17.6 or later",
@@ -72,795 +83,280 @@
           "installUrl": "https://apps.apple.com/us/app/pure-scan-ingredient-checker/id6758033301",
           "sameAs": "https://apps.apple.com/us/app/pure-scan-ingredient-checker/id6758033301",
           "isAccessibleForFree": false,
-          "publisher": { "@id": "https://pure-scan.app/#organization" }
+          "publisher": {
+            "@id": "https://pure-scan.app/#organization"
+          },
+          "softwareVersion": "1.0.7",
+          "downloadUrl": "https://apps.apple.com/us/app/pure-scan-ingredient-checker/id6758033301",
+          "availableOnDevice": "iPhone",
+          "screenshot": [
+            "https://pure-scan.app/assets/images/treats.webp",
+            "https://pure-scan.app/assets/images/pizza.webp"
+          ],
+          "featureList": [
+            "Food barcode scanning",
+            "Ingredient and additive explanations",
+            "Seed oil checks",
+            "Allergen preferences",
+            "Brand ownership lookup"
+          ],
+          "offers": [
+            {
+              "@type": "Offer",
+              "url": "https://apps.apple.com/us/app/pure-scan-ingredient-checker/id6758033301",
+              "name": "Premium Monthly",
+              "price": "9.99",
+              "priceCurrency": "USD",
+              "eligibleRegion": "US"
+            },
+            {
+              "@type": "Offer",
+              "url": "https://apps.apple.com/us/app/pure-scan-ingredient-checker/id6758033301",
+              "name": "Premium Yearly",
+              "price": "34.99",
+              "priceCurrency": "USD",
+              "eligibleRegion": "US"
+            }
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://pure-scan.app/#page",
+          "url": "https://pure-scan.app/",
+          "name": "Pure Scan – Food Scanner & Ingredient Checker for iPhone",
+          "isPartOf": {
+            "@id": "https://pure-scan.app/#website"
+          },
+          "mainEntity": {
+            "@id": "https://pure-scan.app/#app"
+          },
+          "inLanguage": "en"
         }
       ]
     }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      /* ── PureScan Brand Palette ── */
-      --green: #1A4331;           /* pureGreen – deep dark green */
-      --green-dim: rgba(26,67,49,0.10);  /* subtle tint for badges/icons */
-      --green-glow: rgba(26,67,49,0.22); /* soft shadow/glow */
-      --green-hover: #14352700;   /* slightly lighter for hover states */
-      --bg: #FCF7EE;              /* pureCream – primary background */
-      --bg2: #F5F0E4;             /* pureSurface – slightly deeper bg */
-      --bg3: #EDE8DA;             /* one shade darker for contrast */
-      --card: #FCF7EE;            /* pureCream – card base */
-      --card-border: rgba(26,67,49,0.12); /* green-tinted border */
-      --text: #1A2B22;            /* very dark green-black for readability */
-      --muted: #5A7A68;           /* muted sage for secondary text */
-    }
-
-    html { scroll-behavior: smooth; scroll-padding-top: 100px; }
-
-    body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-
-    /* ── NAV ── */
-    nav {
-      position: sticky;
-      top: 0; left: 0; right: 0;
-      z-index: 100;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 20px 40px;
-      background: rgba(252, 247, 238, 0.92); /* pureCream semi-transparent */
-      backdrop-filter: blur(20px);
-      border-bottom: 1px solid var(--card-border);
-    }
-
-    .nav-logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-    }
-
-    .nav-logo-icon {
-      width: 32px;
-      height: 32px;
-      background: var(--green);
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 16px;
-    }
-
-    .nav-logo-text {
-      font-size: 18px;
-      font-weight: 700;
-      color: var(--text);
-      letter-spacing: -0.3px;
-    }
-
-    .nav-logo-text span { color: var(--green); }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 32px;
-      list-style: none;
-    }
-
-    .nav-links a {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 15px;
-      font-weight: 500;
-      transition: color 0.2s;
-    }
-
-    .nav-links a:hover { color: var(--text); }
-
-    .nav-cta {
-      display: flex;
-      gap: 12px;
-    }
-
-    .btn-ghost {
-      padding: 9px 20px;
-      border: 1px solid var(--card-border);
-      border-radius: 8px;
-      color: var(--text);
-      background: var(--card);
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 500;
-      transition: all 0.2s;
-    }
-
-    .btn-ghost:hover {
-      border-color: var(--green);
-      color: var(--green);
-      background: var(--green-dim);
-    }
-
-    .btn-primary {
-      padding: 9px 20px;
-      background: var(--green);
-      border-radius: 8px;
-      color: #FCF7EE; /* pureCream text on pureGreen */
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 700;
-      transition: all 0.2s;
-    }
-
-    .btn-primary:hover {
-      background: #122E22; /* darker pureGreen for hover */
-      transform: translateY(-1px);
-      box-shadow: 0 6px 24px var(--green-glow);
-    }
-
-    .app-store-badge {
-      display: inline-flex;
-    }
-    .app-store-badge img {
-      height: 40px;
-      width: auto;
-      transition: transform 0.2s, opacity 0.2s;
-    }
-    .app-store-badge:hover img {
-      transform: scale(1.05);
-      opacity: 0.9;
-    }
-    
-    .app-store-badge-hero {
-      display: inline-flex;
-    }
-    .app-store-badge-hero img {
-      height: 56px;
-      width: auto;
-      transition: transform 0.25s, opacity 0.25s;
-      border-radius: 8px;
-    }
-    .app-store-badge-hero:hover img {
-      transform: translateY(-2px);
-      opacity: 0.95;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-    }
-
-    /* ── HERO ── */
-    .hero {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 160px 24px 80px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero::before {
-      content: '';
-      position: absolute;
-      top: 0px;
-      left: -200px; /* Moved gradient to match phone on the left */
-      width: 900px;
-      height: 900px;
-      background: radial-gradient(circle at center, rgba(26,67,49,0.08) 0%, transparent 60%);
-      pointer-events: none;
-    }
-
-    .hero-container {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 80px;
-      max-width: 1200px;
-      width: 100%;
-      margin: 0 auto;
-      flex-direction: row-reverse; /* Swap sides! Text on right, Visual on Left */
-      transform: translateX(-40px); /* Shift entire hero slightly leftward */
-    }
-
-    .hero-content {
-      flex: 1;
-      max-width: 580px;
-      text-align: left;
-    }
-
-    .hero-visual {
-      flex: 1;
-      display: flex;
-      justify-content: center; /* Center the phone perfectly in its left column */
-      position: relative;
-    }
-
-    .hero-phone {
-      width: 100%;
-      max-width: 440px;
-      height: auto;
-      object-fit: contain;
-      filter: drop-shadow(0 30px 60px rgba(26,67,49,0.18));
-      animation: float 6s ease-in-out infinite;
-    }
-
-    @keyframes float {
-      0% { transform: translateY(0px) rotate(0deg); }
-      50% { transform: translateY(-15px) rotate(-1deg); }
-      100% { transform: translateY(0px) rotate(0deg); }
-    }
-
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--green-dim);
-      border: 1px solid rgba(26,67,49,0.20);
-      border-radius: 100px;
-      padding: 6px 16px;
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--green);
-      margin-bottom: 24px;
-      letter-spacing: 0.3px;
-    }
-
-    .hero-badge-dot {
-      width: 6px;
-      height: 6px;
-      background: var(--green);
-      border-radius: 50%;
-      animation: pulse 2s infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.5; transform: scale(0.8); }
-    }
-
-    .hero h1 {
-      font-size: clamp(42px, 5vw, 68px);
-      font-weight: 900;
-      line-height: 1.1;
-      letter-spacing: -2px;
-      margin-bottom: 24px;
-    }
-
-    .hero h1 .accent { color: var(--green); }
-
-    .hero p {
-      font-size: clamp(16px, 1.6vw, 18px);
-      color: var(--muted);
-      margin-bottom: 40px;
-      line-height: 1.7;
-    }
-
-    .hero-buttons {
-      display: flex;
-      gap: 16px;
-      flex-wrap: wrap;
-      align-items: center;
-    }
-
-    .btn-hero-secondary {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 16px 32px;
-      background: var(--card);
-      border: 1px solid var(--card-border);
-      border-radius: 12px;
-      color: var(--text);
-      text-decoration: none;
-      font-size: 16px;
-      font-weight: 600;
-      transition: all 0.25s;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.02);
-      height: 56px; /* Match app store badge height */
-    }
-
-    .btn-hero-secondary:hover {
-      border-color: rgba(0,0,0,0.15);
-      background: var(--bg2);
-      transform: translateY(-2px);
-    }
-
-    /* ── STATS ── */
-    .stats-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 24px;
-      margin-top: 56px;
-      padding-top: 36px;
-      border-top: 1px solid var(--card-border);
-      width: 100%;
-    }
-
-    .stat-item { text-align: left; }
-
-    .stat-value {
-      font-size: 26px; /* Slightly smaller to fit gracefully */
-      font-weight: 800;
-      color: var(--text);
-      letter-spacing: -1px;
-    }
-    
-    .stat-value span { color: var(--green); }
-
-    .stat-label {
-      font-size: 12px;
-      color: var(--muted);
-      font-weight: 600;
-      margin-top: 4px;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-
-    /* Responsive Hero adjustments */
-    @media (max-width: 960px) {
-      .hero {
-        padding: 120px 24px 60px;
-      }
-      .hero-container {
-        flex-direction: column; /* Reverts to vertical stack on mobile */
-        text-align: center;
-        gap: 60px;
-        transform: none; /* Reset shift on mobile */
-      }
-      .hero-content {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-      }
-      .hero-visual {
-        justify-content: center;
-        width: 100%;
-      }
-      .hero-phone {
-        max-width: 320px;
-      }
-      .hero-buttons {
-        justify-content: center;
-      }
-      .stats-row {
-        justify-content: center;
-        flex-wrap: wrap; /* Allow wrapping on small screens */
-      }
-      .stat-item {
-        text-align: center;
-      }
-    }
-
-    /* ── SECTION ── */
-    section {
-      padding: 100px 24px;
-      max-width: 1140px;
-      margin: 0 auto;
-    }
-
-    .section-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--bg2);
-      border: 1px solid var(--card-border);
-      border-radius: 100px;
-      padding: 5px 14px;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--muted);
-      letter-spacing: 0.5px;
-      text-transform: uppercase;
-      margin-bottom: 20px;
-    }
-
-    .section-title {
-      font-size: clamp(30px, 4vw, 52px);
-      font-weight: 800;
-      letter-spacing: -1.5px;
-      line-height: 1.1;
-      margin-bottom: 16px;
-    }
-
-    .section-subtitle {
-      font-size: 17px;
-      color: var(--muted);
-      max-width: 520px;
-      line-height: 1.7;
-    }
-
-    /* ── FEATURES ── */
-    .features-header {
-      text-align: center;
-      margin-bottom: 64px;
-    }
-
-    .features-header .section-subtitle {
-      margin: 0 auto;
-    }
-
-    .features-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
-      gap: 20px;
-    }
-
-    .feature-card {
-      background: var(--card);
-      border: 1px solid var(--card-border);
-      border-radius: 20px;
-      padding: 32px;
-      transition: all 0.3s ease;
-      position: relative;
-      overflow: hidden;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.02);
-    }
-
-    .feature-card::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 2px;
-      background: linear-gradient(90deg, transparent, var(--green), transparent);
-      opacity: 0;
-      transition: opacity 0.3s;
-    }
-
-    .feature-card:hover {
-      border-color: rgba(26,67,49,0.25);
-      transform: translateY(-4px);
-      box-shadow: 0 20px 40px rgba(0,0,0,0.06);
-    }
-
-    .feature-card:hover::before { opacity: 1; }
-
-    .feature-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 12px;
-      background: var(--green-dim);
-      border: 1px solid rgba(26,67,49,0.18);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 22px;
-      margin-bottom: 20px;
-    }
-
-    .feature-title {
-      font-size: 17px;
-      font-weight: 700;
-      margin-bottom: 8px;
-      color: var(--text);
-    }
-
-    .feature-desc {
-      font-size: 14px;
-      color: var(--muted);
-      line-height: 1.7;
-    }
-
-    /* ── LEGAL LINKS ── */
-    .legal-section {
-      text-align: center;
-    }
-
-    .legal-cards {
-      display: flex;
-      gap: 24px;
-      justify-content: center;
-      flex-wrap: wrap;
-      margin-top: 56px;
-    }
-
-    .legal-card {
-      background: var(--card);
-      border: 1px solid var(--card-border);
-      border-radius: 20px;
-      padding: 40px 48px;
-      text-decoration: none;
-      color: var(--text);
-      transition: all 0.3s;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 12px;
-      min-width: 220px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.02);
-    }
-
-    .legal-card:hover {
-      border-color: rgba(26,67,49,0.28);
-      background: var(--bg2);
-      transform: translateY(-4px);
-      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
-    }
-
-    .legal-card-icon {
-      font-size: 36px;
-    }
-
-    .legal-card-title {
-      font-size: 17px;
-      font-weight: 700;
-    }
-
-    .legal-card-subtitle {
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-    .legal-card-arrow {
-      font-size: 18px;
-      color: var(--green);
-      margin-top: 8px;
-    }
-
-    /* ── FOOTER ── */
-    footer {
-      border-top: 1px solid var(--card-border);
-      padding: 40px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: gap;
-      gap: 20px;
-      max-width: 1140px;
-      margin: 0 auto;
-    }
-
-    .footer-logo {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      text-decoration: none;
-    }
-
-    .footer-logo-mark {
-      width: 26px;
-      height: 26px;
-      background: var(--green);
-      border-radius: 6px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 13px;
-      color: #FFFFFF;
-    }
-
-    .footer-logo-name {
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--text);
-    }
-
-    .footer-links {
-      display: flex;
-      gap: 24px;
-      list-style: none;
-    }
-
-    .footer-links a {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 500;
-      transition: color 0.2s;
-    }
-
-    .footer-links a:hover { color: var(--text); }
-
-    .footer-copy {
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-    /* ── DISCLAIMER BANNER ── */
-    .disclaimer-bar {
-      background: rgba(212, 160, 23, 0.08);
-      border-top: 1px solid rgba(212, 160, 23, 0.25);
-      border-bottom: 1px solid rgba(212, 160, 23, 0.25);
-      padding: 14px 24px;
-      text-align: center;
-      font-size: 12px;
-      color: #8B6500; /* warm amber text on cream bg */
-      font-weight: 600;
-      line-height: 1.6;
-    }
-
-    /* ── RESPONSIVE ── */
-    @media (max-width: 680px) {
-      nav { padding: 16px 20px; }
-      .nav-links { display: none; }
-      footer { flex-direction: column; text-align: center; }
-      .footer-links { flex-wrap: wrap; justify-content: center; }
-    }
-  </style>
+  <meta name="theme-color" content="#f7edda" />
+  <link rel="stylesheet" href="assets/site.css" />
+  <link rel="preload" href="assets/images/provisions-small.webp" as="image" media="(max-width: 760px)" fetchpriority="high" />
+  <link rel="preload" href="assets/images/provisions.webp" as="image" media="(min-width: 761px)" fetchpriority="high" />
+  <link rel="preload" href="assets/fonts/newsreader-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin />
+  <script src="assets/site.js" defer></script>
+  <noscript><style>.pin, .choice, .magnify, .hamburger { display: none }</style></noscript>
 </head>
-<body>
-
-  <!-- NAV -->
-  <nav>
-    <a href="/" class="nav-logo">
-      <img src="logo-96.webp" width="32" height="32" alt="PureScan Logo" style="width: 32px; height: 32px; object-fit: contain; border-radius: 8px; border: 1px solid rgba(0,0,0,0.05);" />
-      <span class="nav-logo-text">Pure<span>Scan</span></span>
-    </a>
-    <ul class="nav-links">
-      <li><a href="#features">Features</a></li>
-      <li><a href="#legal">Legal</a></li>
-    </ul>
-    <div class="nav-cta">
-      <a href="https://apps.apple.com/app/pure-scan-ingredient-checker/id6758033301" class="app-store-badge" target="_blank" rel="noopener noreferrer">
-        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="120" height="40" />
-      </a>
+<body id="top" class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="rail">
+      <a class="logo" href="#top" aria-label="Pure Scan home"><svg class="mark" viewBox="0 0 40 40" width="39" height="39" aria-hidden="true">
+          <path d="M2 10V6Q2 2 6 2H10 M30 2H34Q38 2 38 6V10 M38 30V34Q38 38 34 38H30 M10 38H6Q2 38 2 34V30" stroke="currentColor" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+          <path fill="currentColor" d="M10 8c4 3.3 9.8 1.7 15 4.2 5.8 2.8 8.3 8.7 6.1 15.5C26 22 18 23.9 14.3 16.4 15.6 24.8 28 23 32.1 31a1.5 1.5 0 0 1-2.8 1.2c-.7-1.5-1.9-2.8-3.3-3.9C12.7 34.2 3.7 23.7 10 8Z"/>
+        </svg><span>Pure Scan</span></a>
+      <nav aria-label="Main" id="menu">
+        <a href="#how-it-works">How it works</a>
+        <a href="#features">What it checks</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="actions">
+        <a class="pill" data-get href="https://apps.apple.com/app/pure-scan-ingredient-checker/id6758033301"><svg class="apple" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+        <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+      </svg>Get the app</a>
+        <button type="button" class="hamburger" aria-label="Open menu" aria-controls="menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
     </div>
-  </nav>
-
-  <!-- DISCLAIMER BAR -->
-  <div class="disclaimer-bar">
-    ⚠️ PureScan is an informational tool only. Scan results are not medical or legal advice. Always consult a qualified professional for health or legal guidance.
-  </div>
-
-  <!-- HERO -->
-  <div class="hero">
-    <div class="hero-container">
-      <div class="hero-content">
-        <div class="hero-badge">
-          <span class="hero-badge-dot"></span>
-          Food &amp; Ingredient Scanner
-        </div>
-        <h1>Scan your food.<br /><span class="accent">Understand</span><br />the ingredients.</h1>
-        <p>PureScan is a food scanner app and ingredient checker for iPhone. Scan a food barcode to explore ingredients, additives, allergens, and brand ownership. A subscription is required for scanning and analysis.</p>
-        
-        <div class="hero-buttons">
-          <a href="https://apps.apple.com/app/pure-scan-ingredient-checker/id6758033301" class="app-store-badge-hero" target="_blank" rel="noopener noreferrer">
-            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="120" height="40" />
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="pitch">
+      <div class="rail">
+        <div class="intro">
+          <a class="rating" href="https://apps.apple.com/app/pure-scan-ingredient-checker/id6758033301?see-all=reviews" aria-label="4.7 on the App Store, read reviews">
+            <span class="stars" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path d="M9.1 1.8a1 1 0 0 1 1.8 0l2.2 4.8 5.3.6a1 1 0 0 1 .6 1.7l-4 3.7 1 5.3a1 1 0 0 1-1.5 1L10 16.2 5.5 19A1 1 0 0 1 4 18l1-5.3L1 9a1 1 0 0 1 .6-1.7l5.3-.6Z"/></svg><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path d="M9.1 1.8a1 1 0 0 1 1.8 0l2.2 4.8 5.3.6a1 1 0 0 1 .6 1.7l-4 3.7 1 5.3a1 1 0 0 1-1.5 1L10 16.2 5.5 19A1 1 0 0 1 4 18l1-5.3L1 9a1 1 0 0 1 .6-1.7l5.3-.6Z"/></svg><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path d="M9.1 1.8a1 1 0 0 1 1.8 0l2.2 4.8 5.3.6a1 1 0 0 1 .6 1.7l-4 3.7 1 5.3a1 1 0 0 1-1.5 1L10 16.2 5.5 19A1 1 0 0 1 4 18l1-5.3L1 9a1 1 0 0 1 .6-1.7l5.3-.6Z"/></svg><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path d="M9.1 1.8a1 1 0 0 1 1.8 0l2.2 4.8 5.3.6a1 1 0 0 1 .6 1.7l-4 3.7 1 5.3a1 1 0 0 1-1.5 1L10 16.2 5.5 19A1 1 0 0 1 4 18l1-5.3L1 9a1 1 0 0 1 .6-1.7l5.3-.6Z"/></svg><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path d="M9.1 1.8a1 1 0 0 1 1.8 0l2.2 4.8 5.3.6a1 1 0 0 1 .6 1.7l-4 3.7 1 5.3a1 1 0 0 1-1.5 1L10 16.2 5.5 19A1 1 0 0 1 4 18l1-5.3L1 9a1 1 0 0 1 .6-1.7l5.3-.6Z"/></svg></span>
+            <span>4.7 on the App Store</span>
           </a>
-          <a href="#features" class="btn-hero-secondary">
-            Explore Features <span>↓</span>
-          </a>
-        </div>
-        
-        <div class="stats-row">
-          <div class="stat-item">
-            <div class="stat-value">0 to 100</div>
-            <div class="stat-label">Score Range</div>
+          <h1 id="pitch">Know what’s<br><em>in your food.</em></h1>
+          <p class="lede">Scan a barcode with your iPhone to check for allergens and learn what each additive does.</p>
+          <div class="cta-row">
+            <a href="https://apps.apple.com/app/pure-scan-ingredient-checker/id6758033301" class="badge"><img src="assets/images/app-store.svg" alt="Download on the App Store" width="165" height="55" /></a>
+            <a class="try" href="#how-it-works"><svg width="25" height="25" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M3 8V5q0-2 2-2h3m8 0h3q2 0 2 2v3m0 8v3q0 2-2 2h-3M8 21H5q-2 0-2-2v-3M3 12h18"/></svg>Explore a scan</a>
           </div>
-          <div class="stat-item">
-            <div class="stat-value">7</div>
-            <div class="stat-label">Seed Oils Checked</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-value">12</div>
-            <div class="stat-label">Allergen Groups</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-value">5<span>+</span></div>
-            <div class="stat-label">Diet Preferences</div>
-          </div>
+          <p class="price">Free to download. Subscription required to scan.</p>
         </div>
       </div>
-      
-      <div class="hero-visual">
-        <img src="hero-phone-960.webp" srcset="hero-phone-640.webp 640w, hero-phone-960.webp 960w, hero-phone-1320.webp 1320w" sizes="(max-width: 960px) 320px, 440px" alt="Pure Scan food scanner app home screen on an iPhone" class="hero-phone" width="960" height="906" fetchpriority="high" />
+      <div class="scene" role="group" aria-label="Explore these illustrative grocery labels">
+        <picture>
+          <source media="(max-width: 760px)" srcset="assets/images/provisions-small.webp"/>
+          <img class="market" src="assets/images/provisions.webp" width="1672" height="941" fetchpriority="high" alt="A baguette, orange juice, oats and vegetables in a Pure Scan market bag." />
+        </picture>
+        <div class="pin bread">
+          <button type="button" class="dot" aria-describedby="tip-bread" aria-label="Bread label tip" aria-controls="tip-bread" aria-expanded="false"></button>
+          <div class="tip" id="tip-bread" hidden>
+            <strong>Does it contain wheat?</strong>
+            <p>Set your allergen preferences to highlight matches in the product record. Always check the package too.</p>
+          </div>
+        </div>
+        <div class="pin juice">
+          <button type="button" class="dot" aria-describedby="tip-juice" aria-label="Orange juice label tip" aria-controls="tip-juice" aria-expanded="false"></button>
+          <div class="tip" id="tip-juice" hidden>
+            <strong>Why add ascorbic acid?</strong>
+            <p>It’s vitamin C. In juice, it can help preserve color and flavor. Look for it on the example label below.</p>
+          </div>
+        </div>
+        <div class="pin oats">
+          <button type="button" class="dot" aria-describedby="tip-oats" aria-label="Oats label tip" aria-controls="tip-oats" aria-expanded="false"></button>
+          <div class="tip" id="tip-oats" hidden>
+            <strong>Just oats?</strong>
+            <p>Check the ingredient list for extras like sweeteners or sunflower oil. The name on the front only tells part of the story.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="demo rail" id="how-it-works" aria-labelledby="demo-title">
+      <div class="demo-intro">
+        <h2 id="demo-title">What’s in a<br><em data-copy="treats">cereal bar?</em><em data-copy="pizza" hidden>frozen pizza?</em></h2>
+        <p class="lede">Point your iPhone at the barcode. Pure Scan checks the ingredient list for seed oils, allergens and additives.</p>
+      </div>
+      <div class="choice">
+        <fieldset>
+          <legend>Choose a sample scan</legend>
+          <label>
+            <input type="radio" name="scan" value="treats" checked />
+            <img loading="lazy" src="assets/images/treats-pack.webp" width="45" height="55" alt="" />
+            <span>Rice Krispies Treats<small>Kellogg’s</small></span>
+          </label>
+          <label>
+            <input type="radio" name="scan" value="pizza" />
+            <img loading="lazy" src="assets/images/pizza-pack.webp" width="45" height="55" alt="" />
+            <span>Supreme Pizza<small>Red Baron</small></span>
+          </label>
+        </fieldset>
+      </div>
+      <div class="studio" aria-live="polite">
+        <div class="phone">
+          <img class="display" data-result="treats" fetchpriority="low" src="assets/images/treats.webp" width="960" height="2077" loading="lazy" alt="Rice Krispies Treats in Pure Scan. Score 28, seed oil detected, 14 or more ingredients, NOVA 4." />
+          <img class="display" data-result="pizza" fetchpriority="low" src="assets/images/pizza.webp" width="960" height="2077" loading="lazy" alt="Red Baron Supreme Pizza in Pure Scan. Score 35, seed oil detected, 28 or more ingredients, NOVA 4." hidden />
+        </div>
+      </div>
+      <div class="readout">
+        <h3>Inside this scan</h3>
+        <dl>
+          <div><dt>Pure Scan score</dt><dd><span data-copy="treats">28</span><span data-copy="pizza" hidden>35</span><small> / 100</small></dd></div>
+          <div><dt>Ingredients</dt><dd><span data-copy="treats">14+</span><span data-copy="pizza" hidden>28+</span></dd></div>
+          <div><dt>Seed oil</dt><dd>Detected</dd></div>
+          <div><dt>Processing</dt><dd>NOVA 4</dd></div>
+        </dl>
+        <p>NOVA 4 means the food is classified as ultra-processed.</p>
+      </div>
+      <p class="credit">Scans from the App Store listing. <a href="https://world.openfoodfacts.org/product/0038000269691">Treats</a> and <a href="https://world.openfoodfacts.org/product/0072180634719">pizza</a> artwork adapted from Open Food Facts contributors, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</p>
+    </section>
+    <section class="features" id="features" aria-labelledby="feature-title">
+      <div class="split">
+        <figure class="feature-image">
+          <div class="bottle">
+            <img class="label-photo" src="assets/images/juice.webp" srcset="assets/images/juice-small.webp 600w, assets/images/juice-medium.webp 880w, assets/images/juice.webp 1254w" sizes="(max-width: 760px) 100vw, (max-width: 1140px) 630px, 52vw" fetchpriority="low" width="1254" height="1254" loading="lazy" alt="Illustrative orange juice label listing orange juice and ascorbic acid." />
+            <span class="lens" aria-hidden="true" hidden></span>
+          </div>
+          <button type="button" class="magnify" aria-pressed="false" aria-describedby="lens-help"><i aria-hidden="true"></i><span>Magnify label</span></button>
+          <figcaption id="lens-help" class="visually-hidden">Turn on the magnifier, then move over the photo, tap the label or use the arrow keys to look closer. Press Escape to close.</figcaption>
+        </figure>
+
+        <div class="feature-copy">
+          <h2 id="feature-title">Read the<br><em>fine print.</em></h2>
+          <details name="features" open>
+            <summary>Ingredients & additives</summary>
+            <p>The ascorbic acid on this juice label is vitamin C. It can help preserve color and flavor. Tap an additive in Pure Scan to see why it’s there. <a href="how-to-read-an-ingredient-list/">How to read an ingredient list</a></p>
+          </details>
+          <details name="features">
+            <summary>Seed oils & processing</summary>
+            <p>Pure Scan checks for canola, soybean, sunflower, corn, safflower, grapeseed and cottonseed oils. When there’s enough information, it also shows a processing level using the NOVA scale.</p>
+          </details>
+          <details name="features">
+            <summary>Allergens & diet preferences</summary>
+            <p>Set your diet and the allergens you want to watch for. The app highlights matches in the product record. For allergies, always check the current package.</p>
+          </details>
+          <details name="features">
+            <summary>Brand ownership</summary>
+            <p>Look up the company behind a brand. Pure Scan uses public records and AI to suggest a likely parent company, so the information can be incomplete or incorrect.</p>
+          </details>
+          <details name="features">
+            <summary>Alternatives & saved products</summary>
+            <p>Scanning a cereal? When Pure Scan finds a better match, it shows you another cereal to consider. Save products in your catalog to compare them on your next shopping trip.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section id="faq" class="faq rail" aria-labelledby="questions">
+      <div>
+        <h2 id="questions">Common<br><em>questions.</em></h2>
+        <p>Still curious? <a href="mailto:purescan.help@gmail.com">Ask us</a></p>
+      </div>
+      <div>
+          <details name="questions">
+            <summary>Is Pure Scan free?</summary>
+            <p>The app is free to download. Scanning and analysis require a paid subscription. The <a href="https://apps.apple.com/us/app/pure-scan-ingredient-checker/id6758033301">U.S. App Store</a> lists plans at $9.99 a month or $34.99 a year. Offers and local prices vary. Check the price and any trial in the app before subscribing. <a href="terms.html">Read the terms</a>.</p>
+          </details>
+          <details name="questions">
+            <summary>Which phones can run Pure Scan?</summary>
+            <p>Our food scanner app works on iPhones running iOS 17.6 or later. There’s currently no Android version.</p>
+          </details>
+          <details name="questions" id="data">
+            <summary>Where do product details come from?</summary>
+            <p>Pure Scan uses <a href="https://world.openfoodfacts.org/">Open Food Facts</a> and its own product database. A recipe can change before the record catches up, so check the package if a detail matters to you.</p>
+          </details>
+          <details name="questions">
+            <summary>What does the score mean?</summary>
+            <p>The score summarizes the app’s analysis on a scale from 0 to 100. Use the ingredient checker to see which ingredients Pure Scan flagged and why.</p>
+          </details>
+          <details name="questions">
+            <summary>Can a scan tell me if a food is safe for me?</summary>
+            <p>No. Pure Scan reads label information and cannot test a food for allergens or contaminants. A missing warning does not guarantee safety. Check the current package and ask the manufacturer or a qualified professional if you’re unsure.</p>
+          </details>
+          <details name="questions">
+            <summary>How do I manage my data?</summary>
+            <p>You can export your history in Privacy &amp; Security in the app. For help deleting account data, <a href="mailto:purescan.help@gmail.com">email support</a>. Our <a href="privacy.html">Privacy Policy</a> explains what we collect and why.</p>
+          </details>
+      </div>
+    </section>
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="rail">
+        <div>
+          <h2 id="closing-title">Bring Pure Scan on <br><em>your next grocery run.</em></h2>
+          <a href="https://apps.apple.com/app/pure-scan-ingredient-checker/id6758033301" class="badge"><img src="assets/images/app-store.svg" alt="Download on the App Store" width="165" height="55" /></a>
+          <p class="price">Free to download. Subscription required to scan.</p>
+        </div>
+        <figure>
+          <img class="qr" src="assets/images/download.svg" width="185" height="185" loading="lazy" alt="QR code to get Pure Scan on the App Store"/>
+          <figcaption>Scan with your iPhone</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer id="legal">
+    <div class="rail">
+      <div class="foot-row">
+        <a class="logo" href="#top" aria-label="Pure Scan home"><svg class="mark" viewBox="0 0 40 40" width="39" height="39" aria-hidden="true">
+          <path d="M2 10V6Q2 2 6 2H10 M30 2H34Q38 2 38 6V10 M38 30V34Q38 38 34 38H30 M10 38H6Q2 38 2 34V30" stroke="currentColor" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+          <path fill="currentColor" d="M10 8c4 3.3 9.8 1.7 15 4.2 5.8 2.8 8.3 8.7 6.1 15.5C26 22 18 23.9 14.3 16.4 15.6 24.8 28 23 32.1 31a1.5 1.5 0 0 1-2.8 1.2c-.7-1.5-1.9-2.8-3.3-3.9C12.7 34.2 3.7 23.7 10 8Z"/>
+        </svg><span>Pure Scan</span></a>
+        <nav aria-label="Footer">
+          <a id="privacy-link" href="privacy.html">Privacy Policy</a>
+          <a id="terms-link" href="terms.html">Terms of Service</a>
+          <a href="mailto:purescan.help@gmail.com">Contact</a>
+        </nav>
+      </div>
+      <div class="foot-meta">
+        <span>© 2026 Pure Scan</span>
+        <p>Pure Scan is for information only. Always check the package for allergens and consult a qualified professional for medical or legal advice.</p>
       </div>
     </div>
-  </div>
-
-  <!-- FEATURES -->
-  <section id="features">
-    <div class="features-header">
-      <div class="section-label">What PureScan Analyzes</div>
-      <h2 class="section-title">Explore food ingredients,<br />additives, and more.</h2>
-      <p class="section-subtitle">PureScan reads a product's ingredient list and nutrition information, then shows what it finds.</p>
-    </div>
-
-    <div class="features-grid">
-      <div class="feature-card">
-        <div class="feature-icon">📋</div>
-        <h3 class="feature-title">Ingredient List</h3>
-        <div class="feature-desc">See the full ingredient list on record for a product before you buy.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🏷️</div>
-        <h3 class="feature-title">Additive Check</h3>
-        <div class="feature-desc">Looks for common colors, sweeteners and preservatives in the ingredient list.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🌿</div>
-        <h3 class="feature-title">Seed Oil Check</h3>
-        <div class="feature-desc">Looks for canola, soybean, sunflower, corn, safflower, grapeseed and cottonseed oil in the ingredient list.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🥜</div>
-        <h3 class="feature-title">Allergen Information</h3>
-        <div class="feature-desc">Shows allergen details on record for a product. If you have an allergy, always check the current package.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🏢</div>
-        <h3 class="feature-title">Brand Ownership</h3>
-        <div class="feature-desc">See the likely parent company behind a brand. Suggested by AI and public data, so it can be wrong.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🍽️</div>
-        <h3 class="feature-title">Processing Check</h3>
-        <div class="feature-desc">Shows when a product looks ultra-processed, based on the NOVA scale, if there is enough data.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🔁</div>
-        <h3 class="feature-title">Other Options</h3>
-        <div class="feature-desc">See other products in the same category when PureScan finds a better match. Not every scan has one.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🎯</div>
-        <h3 class="feature-title">Your Preferences</h3>
-        <div class="feature-desc">Tell PureScan your diet and allergens so results reflect what matters to you.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">ℹ️</div>
-        <h3 class="feature-title">What a Scan Can't Tell You</h3>
-        <div class="feature-desc">PureScan reads labels. It does not test food, so it can't measure heavy metals, microplastics or other contaminants.</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- DATA SOURCES -->
-  <section id="data" style="padding-top: 0; padding-bottom: 0;">
-    <div class="section-label">Data Sources</div>
-    <h2 class="section-title">Where the data comes from.</h2>
-    <p class="section-subtitle">Product records come from Open Food Facts and our own database, and can be incomplete or out of date. Check the package when it matters.</p>
-  </section>
-
-  <!-- LEGAL LINKS -->
-  <section id="legal" style="padding-bottom: 120px;">
-    <div class="legal-section">
-      <div class="section-label">Legal & Privacy</div>
-      <h2 class="section-title">Transparent by design.</h2>
-      <p class="section-subtitle" style="margin: 0 auto;">Read the Terms of Service and Privacy Policy. Both are written in plain language.</p>
-
-      <div class="legal-cards">
-        <a href="terms.html" class="legal-card" id="terms-link">
-          <div class="legal-card-icon">📋</div>
-          <div class="legal-card-title">Terms of Service</div>
-          <div class="legal-card-subtitle">Usage rules, subscriptions & limits of liability</div>
-          <div class="legal-card-arrow">→</div>
-        </a>
-        <a href="privacy.html" class="legal-card" id="privacy-link">
-          <div class="legal-card-icon">🔐</div>
-          <div class="legal-card-title">Privacy Policy</div>
-          <div class="legal-card-subtitle">Data collection, usage & your rights</div>
-          <div class="legal-card-arrow">→</div>
-        </a>
-      </div>
-
-      <p style="margin-top: 40px; font-size: 13px; color: var(--muted); max-width: 540px; margin-left: auto; margin-right: auto; line-height: 1.7;">
-        For privacy inquiries or data deletion requests, contact us at
-        <a href="mailto:purescan.help@gmail.com" style="color: var(--green); text-decoration: none;">purescan.help@gmail.com</a>
-      </p>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <a href="/" class="footer-logo">
-      <img src="logo-96.webp" width="26" height="26" alt="PureScan Logo" style="width: 26px; height: 26px; object-fit: contain; border-radius: 6px; border: 1px solid rgba(0,0,0,0.05);" />
-      <span class="footer-logo-name">PureScan</span>
-    </a>
-    <ul class="footer-links">
-      <li><a href="terms.html">Terms of Service</a></li>
-      <li><a href="privacy.html">Privacy Policy</a></li>
-      <li><a href="mailto:purescan.help@gmail.com">Contact</a></li>
-    </ul>
-    <span class="footer-copy">© 2026 PureScan. All rights reserved.</span>
   </footer>
-
+  <dialog id="download" aria-labelledby="download-title">
+    <button autofocus type="button" class="close" aria-label="Close download window"></button>
+    <img class="app-icon" src="tt-assets/app-icon-108.webp" width="64" height="64" alt="" />
+    <h2 id="download-title">Get Pure Scan</h2>
+    <p>Scan this code with your iPhone camera.</p>
+    <img class="qr" src="assets/images/download.svg" width="185" height="185" alt="QR code for Pure Scan on the App Store" />
+    <a href="https://apps.apple.com/app/pure-scan-ingredient-checker/id6758033301" class="badge"><img src="assets/images/app-store.svg" alt="Download on the App Store" width="165" height="55" /></a>
+    <p class="price">Free to download. Subscription required to scan.</p>
+  </dialog>
 </body>
 </html>

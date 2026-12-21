@@ -1,0 +1,54 @@
+.guide-header {padding: clamp(25px,4vw,72px) 0 clamp(35px,4.2vw,80px); border-top: 1px solid var(--line)}
+.byline, .guide-tools {display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .65rem 1rem; font-size: .92rem}
+.byline > :first-child {font-weight: 650}
+.guide h1 {font-size: clamp(3.3rem,7.15vw,7.8rem); max-width: 12.4em; margin: .5em 0 .2em; text-wrap: balance}
+.guide-header p {max-width: 53ch; text-wrap: pretty}
+.spread {display: grid; grid-template-columns: 46% 46%; gap: 8%; align-items: start}
+.sample {position: sticky; top: 46px}
+.sample figure {background: #f1e6cb; padding: clamp(23px,3.3vw,56px); color: #123526; font-size: clamp(1.1rem,1.62vw,1.8rem); letter-spacing: -.018em; line-height: 1.6}
+.sample figcaption {font-size: .82rem; margin: 0 0 2.2em; letter-spacing: .01em}
+.sample h2 {font-size: clamp(2.15rem,3.45vw,4rem); border-bottom: 3px solid; margin-bottom: .4em; padding-bottom: .25em}
+.sample p + p {margin-top: 1.25em; border-top: 1px solid var(--line); padding-top: 1em; font-size: .87em}
+.sample a {text-decoration-thickness: 1px}
+.sample a:hover, .sample a:focus-visible {background: #ffe398}
+.guide-tools {margin-top: 14px; font-size: .86rem}
+.guide-tools button {text-decoration: underline; text-underline-offset: 3px; font-weight: 650; padding-block: .55rem}
+.notes section {border-top: 1px solid var(--line); padding: 2.1em 0 2.5em; scroll-margin-top: 6vh}
+.notes h2, .references h2 {font-size: clamp(2rem,2.9vw,3.1rem); line-height: 1.07; margin-bottom: .48em}
+.notes p {font-size: clamp(1.05rem,1.3vw,1.3rem); line-height: 1.6; letter-spacing: -.012em; text-wrap: pretty}
+.notes p + p {margin-top: .85em}
+.notes section:target h2 {text-decoration: underline #cf9f51 2px; text-underline-offset: .18em}
+.next-scan {border-top: 1px solid var(--line); padding-top: 2em}
+.next-scan a {font-size: 1.22em; font-weight: 600}
+.next-scan p {font-size: .95em; margin-top: .8em}
+.references {border-top: 1px solid var(--line); padding-block: 2.8em 4.5em; margin-top: var(--space)}
+.references p {margin-top: .6em}
+.print-address {display: none}
+@media (max-width: 820px) {
+  .spread {display: block}
+  .guide h1 {font-size: clamp(2.75rem,11vw,4.1rem); max-width: 8em; margin-top: .7em}
+  .sample {margin-bottom: 2.6em; position: static}
+  .guide-tools {gap: 0 1rem}
+  .byline {font-size: .8rem}
+  .notes section {padding-block: 1.65em 2em}
+}
+@media (max-height: 680px) {.sample {position: static}}
+@page {margin: .58in}
+@media print {
+  :root {--gutter: 0px; color: #111; background: white}
+  body {font-size: 10pt}
+  .mast, .skip, footer, .guide-tools, .next-scan, dialog {display: none}
+  .guide-header, .references, .notes section {margin: 0; padding: 0; border: 0}
+  .guide h1 {font-size: 27pt; margin: 12pt 0 5pt; max-width: none}
+  .guide-header p, .notes p {font-size: 10.5pt; line-height: 1.35; max-width: none}
+  .byline, .references p {font-size: 9pt}
+  .spread, .print-address {display: block}
+  .sample {position: static; margin: 12pt 0}
+  .sample figure {color: black; background: none; border: 1pt solid; padding: 10pt; font-size: 11pt; line-height: 1.28}
+  .sample figcaption {font-size: 9pt; float: right; margin: 0}
+  .sample h2, .notes h2, .references h2 {font-size: 15pt; margin: 10pt 0 3pt; line-height: 1.06; text-decoration: none !important}
+  .sample h2 {margin-top: 0; border-width: 1pt}
+  .sample p + p, .notes p + p, .references p {margin-top: 4pt; padding: 0; border: 0}
+  .sample a, .byline a {text-decoration: none}
+  .print-address {font-weight: bold}
+}

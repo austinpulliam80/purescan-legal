@@ -2,7 +2,13 @@
 <html lang="en">
 <head>
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-514BHGE3MR"></script>
+  <script>
+    if (['pure-scan.app', 'www.pure-scan.app'].includes(location.hostname)) {
+      const analytics = document.createElement('script');
+      analytics.src = 'https://www.googletagmanager.com/gtag/js?id=G-514BHGE3MR';
+      document.head.append(analytics);
+    }
+  </script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -11,135 +17,48 @@
     gtag('config', 'G-514BHGE3MR');
   </script>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
-  <title>PURE Scan - Know What's In Your Food</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pure Scan | Ingredient Checker for iPhone</title>
   <link rel="icon" type="image/png" href="/tt-assets/favicon.png" />
   <meta name="robots" content="noindex" />
   <link rel="canonical" href="https://pure-scan.app/healthmaxxed/" />
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --bg:      #FCF7EE;   /* pureCream — page background */
-      --bg2:     #F5F0E4;   /* pureSurface — feature cards */
-      --accent:  #1A4331;   /* pureGreen */
-      --accent2: #2F6B4F;   /* lighter green (gradient end) */
-      --accent3: #12301F;   /* darker green */
-      --text:    #1A4331;
-      --muted:   #7C7668;
-      --serif:   "New York", "Iowan Old Style", Georgia, "Times New Roman", serif;
-    }
-    html, body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      min-height: 100vh;
-      width: 100%;
-      max-width: 430px;
-      margin: 0 auto;
-      overflow-x: hidden;
-    }
-    .page { display: flex; flex-direction: column; align-items: center; padding: 28px 24px 40px; min-height: 100vh; }
-    .brand { display: flex; align-items: center; gap: 10px; align-self: flex-start; margin-bottom: 40px; }
-    .brand img { height: 36px; width: auto; border-radius: 9px; }
-    .brand span { font-family: var(--serif); font-size: 21px; font-weight: 800; letter-spacing: -.02em; color: var(--text); }
-    .headline { font-family: var(--serif); font-size: clamp(34px, 9.5vw, 44px); font-weight: 700; line-height: 1.08; letter-spacing: -.02em; text-align: left; align-self: flex-start; margin-bottom: 12px; }
-    .headline span { background: linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; display: block; }
-    .subhead { font-size: 16px; font-weight: 400; color: var(--muted); text-align: left; align-self: flex-start; line-height: 1.55; margin-bottom: 36px; }
-    .mockup { width: 100%; height: auto; max-width: 350px; display: block; margin: 0 auto 34px; filter: drop-shadow(0 20px 45px rgba(26,67,49,.18)); }
-    .cta-btn { display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%; padding: 18px 24px; background: linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%); color: #ffffff; border-radius: 14px; font-size: 17px; font-weight: 700; letter-spacing: -.01em; text-decoration: none; box-shadow: 0 10px 24px rgba(26,67,49,.25); transition: opacity .15s, transform .1s; -webkit-tap-highlight-color: transparent; }
-    .cta-btn:active { opacity: .85; transform: scale(.98); }
-    .cta-icon { width: 28px; height: 28px; }
-    .cta-sub { margin-top: 12px; margin-bottom: 38px; font-size: 12px; color: var(--muted); text-align: center; }
-    .features { width: 100%; display: flex; flex-direction: column; gap: 12px; margin-bottom: 32px; }
-    .feature { display: flex; align-items: center; gap: 14px; background: var(--bg2); border: 1px solid rgba(26,67,49,.12); border-radius: 14px; padding: 16px; }
-    .feature-icon { font-size: 22px; flex-shrink: 0; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; background: rgba(26,67,49,.08); border-radius: 10px; }
-    .feature-text strong { display: block; font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 2px; }
-    .feature-text span { font-size: 13px; color: var(--muted); line-height: 1.4; }
-    .disclaimer { font-size: 11px; color: #A39C8B; text-align: center; line-height: 1.5; max-width: 320px; margin: 0 auto; }
-    .tiktok-overlay { display: none; position: fixed; inset: 0; background: rgba(18,48,31,.72); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); z-index: 999; align-items: center; justify-content: center; padding: 24px; }
-    .tiktok-overlay.show { display: flex; }
-    .tiktok-card { background: #FCF7EE; border: 1px solid rgba(26,67,49,.15); border-radius: 24px; padding: 36px 28px; text-align: center; max-width: 320px; width: 100%; }
-    .tiktok-card .app-icon { width: 72px; height: 72px; border-radius: 16px; margin: 0 auto 20px; display: block; }
-    .tiktok-card h2 { font-size: 19px; font-weight: 700; color: #1A4331; line-height: 1.35; margin-bottom: 10px; }
-    .tiktok-card h2 .dots { letter-spacing: 2px; }
-    .tiktok-card p { font-size: 14px; color: rgba(26,67,49,.55); line-height: 1.5; }
-    .tiktok-arrow { position: fixed; top: 14px; right: 16px; z-index: 1000; animation: bounce 1.2s ease-in-out infinite; }
-    .tiktok-arrow svg { width: 56px; height: 56px; filter: drop-shadow(0 0 12px rgba(255,255,255,.8)); }
-    @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
-  </style>
+  <link rel="stylesheet" href="../assets/site.css" />
 </head>
-<body>
-  <div class="tiktok-overlay" id="tiktokOverlay">
-    <div class="tiktok-arrow">
-      <svg viewBox="0 0 24 24" fill="white"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" transform="rotate(-90 12 12)"/></svg>
+<body class="creator">
+  <main>
+    <div class="creator-head">
+      <a class="logo" href="/" aria-label="Pure Scan home"><svg class="mark" viewBox="0 0 40 40" width="39" height="39" aria-hidden="true">
+          <path d="M2 10V6Q2 2 6 2H10 M30 2H34Q38 2 38 6V10 M38 30V34Q38 38 34 38H30 M10 38H6Q2 38 2 34V30" stroke="currentColor" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+          <path fill="currentColor" d="M10 8c4 3.3 9.8 1.7 15 4.2 5.8 2.8 8.3 8.7 6.1 15.5C26 22 18 23.9 14.3 16.4 15.6 24.8 28 23 32.1 31a1.5 1.5 0 0 1-2.8 1.2c-.7-1.5-1.9-2.8-3.3-3.9C12.7 34.2 3.7 23.7 10 8Z"/>
+        </svg><span>Pure Scan</span></a>
+      <h1>Know what’s<br>in your food.</h1>
+      <p>Scan a barcode with your iPhone to see ingredients, additives, and allergens in seconds.</p>
+      <a id="downloadBtn" class="badge" href="https://apps.apple.com/us/app/pure-scan-ingredient-checker/id6758033301?ppid=6e7ad261-befe-47a2-8b94-22e8a47863fa"><img src="../assets/images/app-store.svg" alt="Download on the App Store" width="165" height="55" /></a>
+      <p class="price">Free to download. Subscription required to scan.</p>
     </div>
-    <div class="tiktok-card">
-      <img class="app-icon" src="/tt-assets/appstore-icon-216.webp" width="72" height="72" alt="App Store" />
-      <h2>Tap the three dots <span class="dots">(•••)</span> above and tap "Open in browser"</h2>
-      <p>Required to open the App Store</p>
-    </div>
-  </div>
-  <div class="page">
-    <div class="brand">
-      <img src="/tt-assets/app-icon-108.webp" width="36" height="36" alt="PURE Scan" />
-      <span>Pure Scan</span>
-    </div>
-    <h1 class="headline">Scan Before<br><span>You Buy</span></h1>
-    <p class="subhead">Scan a food barcode to see its ingredients, allergens and score in seconds.</p>
-    <img class="mockup" src="/tt-assets/app-mockup.webp" width="921" height="1100" fetchpriority="high" alt="PURE Scan App" />
-    <a class="cta-btn" id="downloadBtn" href="https://apps.apple.com/us/app/pure-scan-ingredient-checker/id6758033301?ppid=6e7ad261-befe-47a2-8b94-22e8a47863fa">
-      <svg class="cta-icon" viewBox="0 0 24 24" fill="#ffffff" xmlns="http://www.w3.org/2000/svg">
-        <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
-      </svg>
-      Download on the App Store
-    </a>
-    <p class="cta-sub">Free to download · Subscription to scan · iOS only</p>
-    <div class="features">
-      <div class="feature">
-        <div class="feature-icon">📷</div>
-        <div class="feature-text">
-          <strong>Scan a Barcode</strong>
-          <span>See ingredients, allergens and a 0 to 100 score in seconds.</span>
-        </div>
-      </div>
-      <div class="feature">
-        <div class="feature-icon">🔁</div>
-        <div class="feature-text">
-          <strong>Other Options</strong>
-          <span>See other products in the same category when Pure Scan finds a better match.</span>
-        </div>
-      </div>
-      <div class="feature">
-        <div class="feature-icon">🏢</div>
-        <div class="feature-text">
-          <strong>Brand Ownership</strong>
-          <span>See the likely parent company behind a brand, suggested by AI and public data.</span>
-        </div>
-      </div>
-    </div>
-    <p class="disclaimer">PURE Scan provides general nutrition information and is not a substitute for professional medical advice.</p>
-  </div>
+    <div class="creator-image"><img class="market" src="../assets/images/tote-small.webp" width="1152" height="648" alt="Groceries in a Pure Scan tote." /></div>
+  </main>
+  <dialog id="tiktokOverlay" aria-labelledby="instruction">
+    <button type="button" class="close" aria-label="Close instructions" autofocus></button>
+    <img class="app-icon" src="../tt-assets/appstore-icon-216.webp" width="64" height="64" alt="" />
+    <h2 id="instruction">Open in browser</h2>
+    <p>Tap the three dots at the top of TikTok, then choose <strong>Open in browser</strong> to continue to the App Store.</p>
+  </dialog>
   <script>
-    (function() {
-      var AFFILIATE = 'https://apps.apple.com/us/app/pure-scan-ingredient-checker/id6758033301?ppid=6e7ad261-befe-47a2-8b94-22e8a47863fa';
-      var ua = navigator.userAgent || '';
-      var isTikTok = /musical_ly|TikTok|Bytedance|aweme/i.test(ua);
-      var overlay = document.getElementById('tiktokOverlay');
-      if (!isTikTok) {
-        window.location.replace(AFFILIATE);
-      } else {
-        document.getElementById('downloadBtn').addEventListener('click', function(e) {
-          e.preventDefault();
-          overlay.classList.add('show');
-        });
-        overlay.addEventListener('click', function(e) {
-          if (e.target === overlay) overlay.classList.remove('show');
-        });
-      }
-    })();
+    const button = document.getElementById('downloadBtn');
+    const overlay = document.getElementById('tiktokOverlay');
+    if (!/musical_ly|TikTok|Bytedance|aweme/i.test(navigator.userAgent)) {
+      location.replace(button.href);
+    } else if (overlay.showModal) {
+      button.addEventListener('click', event => {
+        event.preventDefault();
+        overlay.showModal();
+      });
+      overlay.querySelector('.close').addEventListener('click', () => overlay.close());
+      overlay.addEventListener('click', event => {
+        if (event.target === overlay) overlay.close();
+      });
+    }
   </script>
 </body>
 </html>
