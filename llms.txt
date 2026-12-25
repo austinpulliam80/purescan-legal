@@ -31,6 +31,7 @@
 ## Pages
 
 - [Home](https://pure-scan.app/): what the app checks and where its data comes from.
+- [Who owns this food brand?](https://pure-scan.app/brands/): search 654 US food brands or walk nine grocery aisles to see the parent company, with sources for every company.
 - [How to read an ingredient list](https://pure-scan.app/how-to-read-an-ingredient-list/): printable guide to a sample U.S. food label.
 - [Seed oil scanner](https://pure-scan.app/seed-oil-scanner/): which oils the app looks for and what a scan cannot do.
 - [Yuka alternatives](https://pure-scan.app/compare/yuka-alternatives/): seven food scanners compared. Pure Scan makes one of them.

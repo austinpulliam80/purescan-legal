@@ -270,6 +270,9 @@ body:has(dialog[open]) {overflow: hidden}
   .closing .qr {width: 150px}
   .foot-meta p {max-width: 52ch}
 }
+@media (max-width: 860px) {
+  .mast nav {gap: 12px; font-size: .86rem; white-space: nowrap}
+}
 @media (max-width: 760px) {
   :root {--header: 77px; --gutter: 5.6vw; --space: clamp(56px, 12vw, 84px)}
   .mast .rail {height: var(--header)}
