@@ -1,0 +1,17 @@
+/* Long articles inside the ingredient library look */
+.prose {border-top: 1px solid var(--line); padding-block: 2.2rem 5rem; font-size: clamp(1.05rem, 1.25vw, 1.2rem); line-height: 1.66}
+.prose > * {max-width: 46rem}
+.prose h2 {font-size: clamp(2rem, 2.9vw, 3rem); margin: 2.4rem 0 1rem}
+.prose h3 {font-size: clamp(1.4rem, 1.8vw, 1.75rem); line-height: 1.2; margin: 1.8rem 0 .6rem}
+.prose p {margin-top: .9rem; text-wrap: pretty}
+.prose ul, .prose ol {margin-top: .9rem; padding-left: 1.3rem}
+.prose li {margin-top: .5rem}
+.prose sup {font-size: .7em; line-height: 0}
+.prose sup a {text-decoration: none}
+.prose .table-wrap {max-width: none; overflow-x: auto; margin-top: 1.2rem}
+.prose table {width: 100%; min-width: 40rem; border-collapse: collapse; font-size: .92rem; line-height: 1.45}
+.prose th, .prose td {text-align: left; vertical-align: top; padding: .8rem .9rem .8rem 0; border-top: 1px solid var(--line)}
+.prose th {font-weight: 700}
+.prose .note {margin-top: 2.5rem; font-size: .95rem; color: #456054}
+.sources-block {border-top: 1px solid var(--line); margin-top: 2.5rem; font-size: .9rem; overflow-wrap: anywhere}
+.sources-block h2 {font: 650 1.05rem/1.4 "DM Sans", sans-serif; margin-top: 1.4rem}

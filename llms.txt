@@ -32,6 +32,8 @@
 
 - [Home](https://pure-scan.app/): what the app checks and where its data comes from.
 - [How to read an ingredient list](https://pure-scan.app/how-to-read-an-ingredient-list/): printable guide to a sample U.S. food label.
+- [Seed oil scanner](https://pure-scan.app/seed-oil-scanner/): which oils the app looks for and what a scan cannot do.
+- [Yuka alternatives](https://pure-scan.app/compare/yuka-alternatives/): seven food scanners compared. Pure Scan makes one of them.
 - [Terms of Service](https://pure-scan.app/terms.html)
 - [Privacy Policy](https://pure-scan.app/privacy.html)
 - [App Store listing](https://apps.apple.com/us/app/pure-scan-ingredient-checker/id6758033301)
@@ -46,5 +48,6 @@
 - [Maltodextrin](https://pure-scan.app/ingredients/maltodextrin/) — Can you tell which starch it came from?
 - [Palm oil](https://pure-scan.app/ingredients/palm-oil/) — What changes when you see “kernel”?
 - [Sodium benzoate](https://pure-scan.app/ingredients/sodium-benzoate/) — What do the words after its name tell you?
+- [Red 40](https://pure-scan.app/ingredients/red-40/): rules by regulator and what studies found.
 - [Soy lecithin](https://pure-scan.app/ingredients/soy-lecithin/) — Is “lecithin (soy)” the same thing?
 - [Sunflower oil](https://pure-scan.app/ingredients/sunflower-oil/) — Did the oil come in with the fruit?
